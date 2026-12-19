@@ -1,0 +1,14 @@
+# Context index
+
+Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md](STATUS.md) and follow the link to the active task. Then read only the documents relevant to that task.
+
+Question | Starting point
+---|---
+What comes next? | [Roadmap](ROADMAP.md)
+Which device constraints matter? | [Hardware](hardware/SUMMARY.md) and [readiness](hardware/readiness.md)
+What is planned? | [Architecture](architecture/README.md) and [specifications](specifications/README.md)
+Why was a choice made? | [Decisions](decisions/README.md)
+How does a task move? | [Engineering](workflows/engineering-workflow.md), [gates](workflows/approval-gates.md), [Git](workflows/git-workflow.md), [Project](workflows/github-project.md)
+How should I gather evidence? | [Context](workflows/context-retrieval.md), [sanitization](workflows/evidence-sanitization.md), [sources](research/sources.md)
+How should I document work? | [Task contract](tasks/TASK-TEMPLATE.md), [validation](validation/README.md)
+What was discovered? | [DISC-001](tasks/DISC-001.md), [DISC-002](tasks/DISC-002.md)

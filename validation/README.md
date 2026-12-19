@@ -1,0 +1,7 @@
+# Validation records
+
+Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from functional acceptance. Keep raw diagnostics private.
+
+- [DISC-001 · Inventory](DISC-001/REPORT.md)
+- [DISC-002 · Readiness](DISC-002/REPORT.md)
+- [SETUP-001 · Bootstrap](SETUP-001/REPORT.md)
