@@ -8,3 +8,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [SETUP-002 · Knowledge system](SETUP-002/REPORT.md)
 - [SETUP-006 · Contracts and environment checks](SETUP-006/REPORT.md)
 - [FND-001 · Windows console host](FND-001/REPORT.md)
+- [FND-002 · Android touch test](FND-002/REPORT.md)
