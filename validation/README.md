@@ -12,3 +12,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [FND-003 · USB round trip](FND-003/REPORT.md)
 - [FND-004 · Protocol v1 handshake](FND-004/REPORT.md)
 - [FND-005 · Installation identity](FND-005/REPORT.md)
+- [FND-006 · USB pairing and authentication](FND-006/REPORT.md)
