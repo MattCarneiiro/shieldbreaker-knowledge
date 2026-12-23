@@ -11,3 +11,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [FND-002 · Android touch test](FND-002/REPORT.md)
 - [FND-003 · USB round trip](FND-003/REPORT.md)
 - [FND-004 · Protocol v1 handshake](FND-004/REPORT.md)
+- [FND-005 · Installation identity](FND-005/REPORT.md)
