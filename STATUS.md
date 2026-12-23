@@ -1,6 +1,8 @@
 # Engineering status
 
-**Active · [FND-002 — Minimal Android Client](tasks/FND-002.md)** — The local touch test runs independently of the Windows host. The [validation record](validation/FND-002/REPORT.md) distinguishes simulated checks from device testing.
+**Active · [FND-003 — USB Communication](tasks/FND-003.md)** — The SHIELD and Windows host exchanged a diagnostic request and reply through ADB reverse. [Physical checks](validation/FND-003/REPORT.md) passed. Integration and final acceptance remain open.
+
+[FND-002](tasks/FND-002.md) was submitted in [product PR #109](https://github.com/MattCarneiiro/shieldbreaker/pull/109) and [knowledge PR #4](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/4).
 
 [FND-001](tasks/FND-001.md) is in review in [product PR #108](https://github.com/MattCarneiiro/shieldbreaker/pull/108) and [knowledge PR #3](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/3).
 

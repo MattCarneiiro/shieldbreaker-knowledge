@@ -7,6 +7,7 @@ Question | Starting point
 What comes next? | [Roadmap](ROADMAP.md)
 How does the local host work? | [Console contract](specifications/FND-001.md) and [checks](validation/FND-001/REPORT.md)
 How does the Android client work? | [Local touch test](specifications/FND-002.md) and [checks](validation/FND-002/REPORT.md)
+How do I test the USB path? | [Diagnostic exchange](specifications/FND-003.md) and [device results](validation/FND-003/REPORT.md)
 Which device constraints matter? | [Hardware](hardware/SUMMARY.md) and [readiness](hardware/readiness.md)
 What is planned? | [Architecture](architecture/README.md) and [specifications](specifications/README.md)
 Why was a choice made? | [Decisions](decisions/README.md)
