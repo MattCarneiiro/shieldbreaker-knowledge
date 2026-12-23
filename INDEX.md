@@ -5,6 +5,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 Question | Starting point
 ---|---
 What comes next? | [Roadmap](ROADMAP.md)
+How does the local host work? | [Console contract](specifications/FND-001.md) and [checks](validation/FND-001/REPORT.md)
 Which device constraints matter? | [Hardware](hardware/SUMMARY.md) and [readiness](hardware/readiness.md)
 What is planned? | [Architecture](architecture/README.md) and [specifications](specifications/README.md)
 Why was a choice made? | [Decisions](decisions/README.md)
