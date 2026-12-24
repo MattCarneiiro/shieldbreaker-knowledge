@@ -1,6 +1,8 @@
 # Engineering status
 
-**Active · [FND-007 — Wi-Fi Communication](tasks/FND-007.md)** — Automated tests and [physical Wi-Fi verification](validation/FND-007/REPORT.md) passed with a temporary firewall exception. Original rules were restored. The current Windows Public profile blocks this executable again. Persistent access, review, acceptance and integration remain open.
+**Active · [FND-008 — Automatic Reconnection](tasks/FND-008.md)** — All 75 automated tests and [physical USB and Wi-Fi restart checks](validation/FND-008/REPORT.md) passed with client 0.7.1. The temporary mapping and firewall rule were removed. Review, acceptance and integration remain open.
+
+[FND-007](tasks/FND-007.md) was submitted in [product PR #114](https://github.com/MattCarneiiro/shieldbreaker/pull/114) and [knowledge PR #9](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/9). [Wi-Fi verification](validation/FND-007/REPORT.md) passed with temporary access. Ongoing firewall access remains undecided.
 
 [FND-006](tasks/FND-006.md) was submitted in [product PR #113](https://github.com/MattCarneiiro/shieldbreaker/pull/113) and [knowledge PR #8](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/8). Both target main. The [USB pairing checks](validation/FND-006/REPORT.md) passed on the physical SHIELD.
 
