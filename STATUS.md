@@ -1,6 +1,8 @@
 # Engineering status
 
-**Active · [FND-005 — Device Identity](tasks/FND-005.md)** — The Host recognized the SHIELD between requests from two distinct installation IDs. [Checks](validation/FND-005/REPORT.md) passed locally. Review, acceptance and integration remain open. A [Play Store crash](validation/FND-005/PLAY-STORE.md) can interrupt device tests.
+**Active · [FND-006 — Pairing and Authentication](tasks/FND-006.md)** — Windows and Android automated checks passed. The physical SHIELD verified the paired Host twice, including after a Host restart. The [validation record](validation/FND-006/REPORT.md) documents the launch fix, tunnel cleanup and remaining lint warning. Review, acceptance and integration remain open.
+
+[FND-005](tasks/FND-005.md) was submitted in [product PR #112](https://github.com/MattCarneiiro/shieldbreaker/pull/112) and [knowledge PR #7](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/7). A separate [Play Store crash](validation/FND-005/PLAY-STORE.md) can interrupt device tests.
 
 [FND-004](tasks/FND-004.md) was submitted in [product PR #111](https://github.com/MattCarneiiro/shieldbreaker/pull/111) and [knowledge PR #6](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/6).
 
