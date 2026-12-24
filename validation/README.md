@@ -7,3 +7,8 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [SETUP-001 · Bootstrap](SETUP-001/REPORT.md)
 - [SETUP-002 · Knowledge system](SETUP-002/REPORT.md)
 - [SETUP-006 · Contracts and environment checks](SETUP-006/REPORT.md)
+- [FND-001 · Windows console host](FND-001/REPORT.md)
+- [FND-002 · Android touch test](FND-002/REPORT.md)
+- [FND-003 · USB round trip](FND-003/REPORT.md)
+- [FND-004 · Protocol v1 handshake](FND-004/REPORT.md)
+- [FND-005 · Installation identity](FND-005/REPORT.md)

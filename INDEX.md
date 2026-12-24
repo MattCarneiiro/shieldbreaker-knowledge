@@ -5,6 +5,11 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 Question | Starting point
 ---|---
 What comes next? | [Roadmap](ROADMAP.md)
+How does the local host work? | [Console contract](specifications/FND-001.md) and [checks](validation/FND-001/REPORT.md)
+How does the Android client work? | [Local touch test](specifications/FND-002.md) and [checks](validation/FND-002/REPORT.md)
+How do I test the USB path? | [v1 handshake](specifications/FND-004.md) and [device results](validation/FND-004/REPORT.md)
+How does the Host recognize an installation? | [Identify](specifications/FND-005.md) and [validation](validation/FND-005/REPORT.md)
+How did client 0.2.0 test USB? | [Original binary exchange](specifications/FND-003.md) and [device results](validation/FND-003/REPORT.md)
 Which device constraints matter? | [Hardware](hardware/SUMMARY.md) and [readiness](hardware/readiness.md)
 What is planned? | [Architecture](architecture/README.md) and [specifications](specifications/README.md)
 Why was a choice made? | [Decisions](decisions/README.md)
