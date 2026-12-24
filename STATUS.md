@@ -1,6 +1,6 @@
 # Engineering status
 
-**Active · [FND-010 — State Synchronization](tasks/FND-010.md)** — All 88 automated tests and the [local Kotlin and C# interoperability check](validation/FND-010/REPORT.md) passed. Physical USB validation of client 0.9.0, review, acceptance and integration remain pending.
+**Active · [FND-010 — State Synchronization](tasks/FND-010.md)** — All 88 automated tests, local Kotlin and C# interoperability and the [physical USB restart checks](validation/FND-010/REPORT.md) passed with client 0.9.0. The SHIELD cleared stale uptime and synchronized with the restarted Host automatically. Review, acceptance and integration remain pending.
 
 [FND-009](tasks/FND-009.md) was submitted in [product PR #116](https://github.com/MattCarneiiro/shieldbreaker/pull/116) and [knowledge PR #11](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/11) on the FND-008 branches. Check the targets before integration. The [physical USB state comparison](validation/FND-009/REPORT.md) passed with client 0.8.0.
 
