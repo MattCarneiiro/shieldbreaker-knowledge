@@ -1,6 +1,8 @@
 # Engineering status
 
-**Active · [FND-009 — Connection State](tasks/FND-009.md)** — All 81 automated tests and the [physical USB state comparison](validation/FND-009/REPORT.md) passed with client 0.8.0. The tablet and Host distinguished a one-shot verification from a live session and reported recovery after a restart. Wi-Fi state labels were tested locally. Review, acceptance and integration remain open.
+**Active · [FND-010 — State Synchronization](tasks/FND-010.md)** — All 88 automated tests, local Kotlin and C# interoperability and the [physical USB restart checks](validation/FND-010/REPORT.md) passed with client 0.9.0. The SHIELD cleared stale uptime and synchronized with the restarted Host automatically. Review, acceptance and integration remain pending.
+
+[FND-009](tasks/FND-009.md) was submitted in [product PR #116](https://github.com/MattCarneiiro/shieldbreaker/pull/116) and [knowledge PR #11](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/11) on the FND-008 branches. Check the targets before integration. The [physical USB state comparison](validation/FND-009/REPORT.md) passed with client 0.8.0.
 
 [FND-008](tasks/FND-008.md) was submitted in [product PR #115](https://github.com/MattCarneiiro/shieldbreaker/pull/115) and [knowledge PR #10](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/10) on the FND-007 branches. Confirm both bases after integrating FND-007. [Physical USB and Wi-Fi restart checks](validation/FND-008/REPORT.md) passed with client 0.7.1.
 
