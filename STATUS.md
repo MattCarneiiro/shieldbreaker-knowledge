@@ -1,6 +1,8 @@
 # Engineering status
 
-**Active · [FND-008 — Automatic Reconnection](tasks/FND-008.md)** — All 75 automated tests and [physical USB and Wi-Fi restart checks](validation/FND-008/REPORT.md) passed with client 0.7.1. The temporary mapping and firewall rule were removed. Review, acceptance and integration remain open.
+**Active · [FND-009 — Connection State](tasks/FND-009.md)** — All 81 automated tests and the [physical USB state comparison](validation/FND-009/REPORT.md) passed with client 0.8.0. The tablet and Host distinguished a one-shot verification from a live session and reported recovery after a restart. Wi-Fi state labels were tested locally. Review, acceptance and integration remain open.
+
+[FND-008](tasks/FND-008.md) was submitted in [product PR #115](https://github.com/MattCarneiiro/shieldbreaker/pull/115) and [knowledge PR #10](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/10) on the FND-007 branches. Confirm both bases after integrating FND-007. [Physical USB and Wi-Fi restart checks](validation/FND-008/REPORT.md) passed with client 0.7.1.
 
 [FND-007](tasks/FND-007.md) was submitted in [product PR #114](https://github.com/MattCarneiiro/shieldbreaker/pull/114) and [knowledge PR #9](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/9). [Wi-Fi verification](validation/FND-007/REPORT.md) passed with temporary access. Ongoing firewall access remains undecided.
 
