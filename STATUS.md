@@ -1,6 +1,8 @@
 # Engineering status
 
-**Active · [FND-006 — Pairing and Authentication](tasks/FND-006.md)** — Windows and Android automated checks passed. The physical SHIELD verified the paired Host twice, including after a Host restart. The [validation record](validation/FND-006/REPORT.md) documents the launch fix, tunnel cleanup and remaining lint warning. Review, acceptance and integration remain open.
+**Active · [FND-007 — Wi-Fi Communication](tasks/FND-007.md)** — Automated tests and [physical Wi-Fi verification](validation/FND-007/REPORT.md) passed with a temporary firewall exception. Original rules were restored. The current Windows Public profile blocks this executable again. Persistent access, review, acceptance and integration remain open.
+
+[FND-006](tasks/FND-006.md) was submitted in [product PR #113](https://github.com/MattCarneiiro/shieldbreaker/pull/113) and [knowledge PR #8](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/8). Both target main. The [USB pairing checks](validation/FND-006/REPORT.md) passed on the physical SHIELD.
 
 [FND-005](tasks/FND-005.md) was submitted in [product PR #112](https://github.com/MattCarneiiro/shieldbreaker/pull/112) and [knowledge PR #7](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/7). A separate [Play Store crash](validation/FND-005/PLAY-STORE.md) can interrupt device tests.
 
