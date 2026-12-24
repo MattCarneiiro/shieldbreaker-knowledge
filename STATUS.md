@@ -1,6 +1,8 @@
 # Engineering status
 
-**Active · [UI-001 — Fullscreen Interface](tasks/UI-001.md)** — All 49 Android tests and the [physical fullscreen checks](validation/UI-001/REPORT.md) passed with client 0.10.0. The SHIELD used the full 1200 × 1920 display in portrait. Landscape was checked in simulation. Review, acceptance and integration remain pending.
+**Active · [UI-002 — Interactive Button](tasks/UI-002.md)** — All 59 Android tests and the [physical button checks](validation/UI-002/REPORT.md) passed with client 0.11.0. Repeated taps, a held press, drag cancellation and reset were verified on the SHIELD. All button actions remain local. Review, acceptance and integration remain pending.
+
+[UI-001](tasks/UI-001.md) was submitted to main in [product PR #118](https://github.com/MattCarneiiro/shieldbreaker/pull/118) and [knowledge PR #13](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/13). These PRs include the FND-008 through FND-010 dependencies because their earlier merges targeted predecessor branches. At submission main contained FND-007. See the [physical fullscreen checks](validation/UI-001/REPORT.md).
 
 [FND-010](tasks/FND-010.md) was submitted in [product PR #117](https://github.com/MattCarneiiro/shieldbreaker/pull/117) and [knowledge PR #12](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/12) on the FND-009 branches. Check the targets before integration. The [physical USB restart checks](validation/FND-010/REPORT.md) passed with client 0.9.0.
 
