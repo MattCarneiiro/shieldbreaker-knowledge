@@ -1,6 +1,14 @@
 # Engineering status
 
-**Active · [FND-007 — Wi-Fi Communication](tasks/FND-007.md)** — Automated tests and [physical Wi-Fi verification](validation/FND-007/REPORT.md) passed with a temporary firewall exception. Original rules were restored. The current Windows Public profile blocks this executable again. Persistent access, review, acceptance and integration remain open.
+**Active · [UI-001 — Fullscreen Interface](tasks/UI-001.md)** — All 49 Android tests and the [physical fullscreen checks](validation/UI-001/REPORT.md) passed with client 0.10.0. The SHIELD used the full 1200 × 1920 display in portrait. Landscape was checked in simulation. Review, acceptance and integration remain pending.
+
+[FND-010](tasks/FND-010.md) was submitted in [product PR #117](https://github.com/MattCarneiiro/shieldbreaker/pull/117) and [knowledge PR #12](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/12) on the FND-009 branches. Check the targets before integration. The [physical USB restart checks](validation/FND-010/REPORT.md) passed with client 0.9.0.
+
+[FND-009](tasks/FND-009.md) was submitted in [product PR #116](https://github.com/MattCarneiiro/shieldbreaker/pull/116) and [knowledge PR #11](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/11) on the FND-008 branches. Check the targets before integration. The [physical USB state comparison](validation/FND-009/REPORT.md) passed with client 0.8.0.
+
+[FND-008](tasks/FND-008.md) was submitted in [product PR #115](https://github.com/MattCarneiiro/shieldbreaker/pull/115) and [knowledge PR #10](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/10) on the FND-007 branches. Confirm both bases after integrating FND-007. [Physical USB and Wi-Fi restart checks](validation/FND-008/REPORT.md) passed with client 0.7.1.
+
+[FND-007](tasks/FND-007.md) was submitted in [product PR #114](https://github.com/MattCarneiiro/shieldbreaker/pull/114) and [knowledge PR #9](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/9). [Wi-Fi verification](validation/FND-007/REPORT.md) passed with temporary access. Ongoing firewall access remains undecided.
 
 [FND-006](tasks/FND-006.md) was submitted in [product PR #113](https://github.com/MattCarneiiro/shieldbreaker/pull/113) and [knowledge PR #8](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/8). Both target main. The [USB pairing checks](validation/FND-006/REPORT.md) passed on the physical SHIELD.
 

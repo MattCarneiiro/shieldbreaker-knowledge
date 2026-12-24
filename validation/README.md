@@ -14,3 +14,7 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [FND-005 · Installation identity](FND-005/REPORT.md)
 - [FND-006 · USB pairing and authentication](FND-006/REPORT.md)
 - [FND-007 · Wi-Fi verification](FND-007/REPORT.md)
+- [FND-008 · Automatic reconnection](FND-008/REPORT.md)
+- [FND-009 · Connection state](FND-009/REPORT.md)
+- [FND-010 · State synchronization](FND-010/REPORT.md)
+- [UI-001 · Fullscreen interface](UI-001/REPORT.md)
