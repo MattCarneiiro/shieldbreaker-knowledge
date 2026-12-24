@@ -17,3 +17,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [FND-008 · Automatic reconnection](FND-008/REPORT.md)
 - [FND-009 · Connection state](FND-009/REPORT.md)
 - [FND-010 · State synchronization](FND-010/REPORT.md)
+- [UI-001 · Fullscreen interface](UI-001/REPORT.md)
