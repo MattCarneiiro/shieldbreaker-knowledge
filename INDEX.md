@@ -11,6 +11,7 @@ How do I test the USB path? | [v1 handshake](specifications/FND-004.md) and [dev
 How does the Host recognize an installation? | [Identify](specifications/FND-005.md) and [validation](validation/FND-005/REPORT.md)
 How do I verify both USB peers? | [USB pairing](specifications/FND-006.md) and [validation](validation/FND-006/REPORT.md)
 How do I test the paired Host over Wi-Fi? | [Wi-Fi verification](specifications/FND-007.md) and [network checks](validation/FND-007/REPORT.md)
+How does the tablet reconnect after a Host restart? | [Foreground reconnection](specifications/FND-008.md) and [restart checks](validation/FND-008/REPORT.md)
 How did client 0.2.0 test USB? | [Original binary exchange](specifications/FND-003.md) and [device results](validation/FND-003/REPORT.md)
 Which device constraints matter? | [Hardware](hardware/SUMMARY.md) and [readiness](hardware/readiness.md)
 What is planned? | [Architecture](architecture/README.md) and [specifications](specifications/README.md)
