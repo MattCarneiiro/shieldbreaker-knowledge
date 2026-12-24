@@ -15,6 +15,7 @@ How does the tablet reconnect after a Host restart? | [Foreground reconnection](
 How can I tell if a session is active? | [Connection state](specifications/FND-009.md) and [state checks](validation/FND-009/REPORT.md)
 Where does the tablet get Host uptime? | [State synchronization](specifications/FND-010.md) and [interoperability checks](validation/FND-010/REPORT.md)
 How do I show or hide Android system bars? | [Fullscreen controls](specifications/UI-001.md) and [layout checks](validation/UI-001/REPORT.md)
+How do button presses and counters work? | [Interactive buttons](specifications/UI-002.md) and [input checks](validation/UI-002/REPORT.md)
 How did client 0.2.0 test USB? | [Original binary exchange](specifications/FND-003.md) and [device results](validation/FND-003/REPORT.md)
 Which device constraints matter? | [Hardware](hardware/SUMMARY.md) and [readiness](hardware/readiness.md)
 What is planned? | [Architecture](architecture/README.md) and [specifications](specifications/README.md)
