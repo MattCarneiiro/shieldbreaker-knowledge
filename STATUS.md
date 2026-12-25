@@ -1,6 +1,6 @@
 # Engineering status
 
-**Active · [UI-003 — Custom Launcher](tasks/UI-003.md)** — Client 0.14.0 opens on a four-tile Control deck. All 75 Android tests passed. See the [launcher checks](validation/UI-003/REPORT.md). Review, acceptance and integration remain pending.
+**Active · [UI-003 — Custom Launcher](tasks/UI-003.md)** — Client 0.14.0 passed all 75 Android tests and the [physical SHIELD checks](validation/UI-003/REPORT.md#physical-shield). Navigation preserved the paired USB session, local progress and the last PC result. All six counter requests matched the Host. Review, acceptance and integration remain pending.
 
 [MAC-003](tasks/MAC-003.md) was submitted to main in [product PR #122](https://github.com/MattCarneiiro/shieldbreaker/pull/122) and [knowledge PR #17](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/17). Review MAC-001 and MAC-002 first. The SHIELD displayed 1, then 3 after a PC-only increment and 0 after reset during the [USB checks](validation/MAC-003/REPORT.md#physical-usb-verification).
 
