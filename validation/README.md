@@ -19,3 +19,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [FND-010 · State synchronization](FND-010/REPORT.md)
 - [UI-001 · Fullscreen interface](UI-001/REPORT.md)
 - [UI-002 · Interactive buttons](UI-002/REPORT.md)
+- [MAC-001 · Authorized action registry](MAC-001/REPORT.md)
