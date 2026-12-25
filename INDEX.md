@@ -19,6 +19,7 @@ How do button presses and counters work? | [Interactive buttons](specifications/
 How does the Host authorize individual actions? | [Action registry](specifications/MAC-001.md) and [console checks](validation/MAC-001/REPORT.md)
 How can a paired tablet operate the PC counter? | [Remote action flow](specifications/MAC-002.md) and [USB results](validation/MAC-002/REPORT.md)
 What does the tablet display after an action? | [Execution feedback](specifications/MAC-003.md) and [feedback checks](validation/MAC-003/REPORT.md)
+Where are PC actions, touch tests and USB tools? | [Control deck](specifications/UI-003.md) and [navigation checks](validation/UI-003/REPORT.md)
 How did client 0.2.0 test USB? | [Original binary exchange](specifications/FND-003.md) and [device results](validation/FND-003/REPORT.md)
 Which device constraints matter? | [Hardware](hardware/SUMMARY.md) and [readiness](hardware/readiness.md)
 What is planned? | [Architecture](architecture/README.md) and [specifications](specifications/README.md)
