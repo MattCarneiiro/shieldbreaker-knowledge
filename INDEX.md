@@ -17,6 +17,7 @@ Where does the tablet get Host uptime? | [State synchronization](specifications/
 How do I show or hide Android system bars? | [Fullscreen controls](specifications/UI-001.md) and [layout checks](validation/UI-001/REPORT.md)
 How do button presses and counters work? | [Interactive buttons](specifications/UI-002.md) and [input checks](validation/UI-002/REPORT.md)
 How does the Host authorize individual actions? | [Action registry](specifications/MAC-001.md) and [console checks](validation/MAC-001/REPORT.md)
+How can a paired tablet operate the PC counter? | [Remote action flow](specifications/MAC-002.md) and [USB results](validation/MAC-002/REPORT.md)
 How did client 0.2.0 test USB? | [Original binary exchange](specifications/FND-003.md) and [device results](validation/FND-003/REPORT.md)
 Which device constraints matter? | [Hardware](hardware/SUMMARY.md) and [readiness](hardware/readiness.md)
 What is planned? | [Architecture](architecture/README.md) and [specifications](specifications/README.md)
