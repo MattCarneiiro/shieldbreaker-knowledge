@@ -1,6 +1,8 @@
 # Engineering status
 
-**Active · [MAC-002 — Remote Action Execution](tasks/MAC-002.md)** — Client 0.12.0 can request two independently authorized PC counter actions. All 77 Host tests, 65 Android tests and [six physical USB requests](validation/MAC-002/REPORT.md) passed. Physical Wi-Fi execution remains unverified. Review, acceptance and integration remain pending.
+**Active · [MAC-003 — Execution Feedback](tasks/MAC-003.md)** — Client 0.13.0 passed 83 Host tests, 68 Android tests, the local TLS check and [six physical USB requests](validation/MAC-003/REPORT.md#physical-usb-verification). The SHIELD displayed 1, then 3 after a PC-only increment, then 0 after reset. Blocked actions showed the correct grant command. Review, acceptance and integration remain pending.
+
+[MAC-002](tasks/MAC-002.md) was submitted to main in [product PR #121](https://github.com/MattCarneiiro/shieldbreaker/pull/121) and [knowledge PR #16](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/16). Review MAC-001 first in both repositories. Client 0.12.0 passed [six physical USB requests](validation/MAC-002/REPORT.md).
 
 [MAC-001](tasks/MAC-001.md) was submitted to main in [product PR #120](https://github.com/MattCarneiiro/shieldbreaker/pull/120) and [knowledge PR #15](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/15). The [local console checks](validation/MAC-001/REPORT.md) covered independent grants and revocation.
 
