@@ -22,3 +22,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [MAC-001 · Authorized action registry](MAC-001/REPORT.md)
 - [MAC-002 · Remote action execution](MAC-002/REPORT.md)
 - [MAC-003 · Execution feedback](MAC-003/REPORT.md)
+- [UI-003 · Custom launcher](UI-003/REPORT.md)

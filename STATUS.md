@@ -1,6 +1,8 @@
 # Engineering status
 
-**Active · [MAC-003 — Execution Feedback](tasks/MAC-003.md)** — Client 0.13.0 passed 83 Host tests, 68 Android tests, the local TLS check and [six physical USB requests](validation/MAC-003/REPORT.md#physical-usb-verification). The SHIELD displayed 1, then 3 after a PC-only increment, then 0 after reset. Blocked actions showed the correct grant command. Review, acceptance and integration remain pending.
+**Active · [UI-003 — Custom Launcher](tasks/UI-003.md)** — Client 0.14.0 opens on a four-tile Control deck. All 75 Android tests passed. See the [launcher checks](validation/UI-003/REPORT.md). Review, acceptance and integration remain pending.
+
+[MAC-003](tasks/MAC-003.md) was submitted to main in [product PR #122](https://github.com/MattCarneiiro/shieldbreaker/pull/122) and [knowledge PR #17](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/17). Review MAC-001 and MAC-002 first. The SHIELD displayed 1, then 3 after a PC-only increment and 0 after reset during the [USB checks](validation/MAC-003/REPORT.md#physical-usb-verification).
 
 [MAC-002](tasks/MAC-002.md) was submitted to main in [product PR #121](https://github.com/MattCarneiiro/shieldbreaker/pull/121) and [knowledge PR #16](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/16). Review MAC-001 first in both repositories. Client 0.12.0 passed [six physical USB requests](validation/MAC-002/REPORT.md).
 
