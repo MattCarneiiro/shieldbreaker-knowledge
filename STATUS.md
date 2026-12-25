@@ -1,6 +1,8 @@
 # Engineering status
 
-**Active · [MAC-001 — Authorized Action Registry](tasks/MAC-001.md)** — The Windows console can allow, test and revoke each of two local counter actions. Permissions expire on exit. All 71 Host tests and [three local console sessions](validation/MAC-001/REPORT.md) passed. The tablet protocol is unchanged. Review, acceptance and integration remain pending.
+**Active · [MAC-002 — Remote Action Execution](tasks/MAC-002.md)** — Client 0.12.0 can request two independently authorized PC counter actions. All 77 Host tests, 65 Android tests and [six physical USB requests](validation/MAC-002/REPORT.md) passed. Physical Wi-Fi execution remains unverified. Review, acceptance and integration remain pending.
+
+[MAC-001](tasks/MAC-001.md) was submitted to main in [product PR #120](https://github.com/MattCarneiiro/shieldbreaker/pull/120) and [knowledge PR #15](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/15). The [local console checks](validation/MAC-001/REPORT.md) covered independent grants and revocation.
 
 [UI-002](tasks/UI-002.md) reached main in [product PR #119](https://github.com/MattCarneiiro/shieldbreaker/pull/119) and [knowledge PR #14](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/14). All 59 Android tests and the [physical button checks](validation/UI-002/REPORT.md) passed with client 0.11.0.
 
