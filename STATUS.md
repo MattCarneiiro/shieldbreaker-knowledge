@@ -1,6 +1,6 @@
 # Engineering status
 
-**Accepted · [UI-005 — Button Configuration](tasks/UI-005.md)** — Client 0.15.0 adds configurable PC buttons to custom pages. It passed all 82 Android tests and the [physical SHIELD checks](validation/UI-005/REPORT.md) over paired USB. Acceptance was pre-approved by the maintainer. Integration is pending. The branches are stacked on UI-004.
+**Accepted · [UI-005 — Button Configuration](tasks/UI-005.md)** — Client 0.15.0 adds configurable PC buttons to custom pages. It passed all 82 Android tests and the [physical SHIELD checks](validation/UI-005/REPORT.md) over paired USB. Acceptance was pre-approved by the maintainer. It was submitted in [product PR #125](https://github.com/MattCarneiiro/shieldbreaker/pull/125) and [knowledge PR #20](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/20). Both target main and include UI-004 until [#124](https://github.com/MattCarneiiro/shieldbreaker/pull/124) and [#19](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/19) are merged.
 
 **Accepted · [UI-004 — Page Management](tasks/UI-004.md)** — The [physical SHIELD checks](validation/UI-004/REPORT.md) passed with the side-by-side Dev installation and a paired USB Host. The maintainer accepted the feature. Integration is pending.
 
