@@ -23,3 +23,5 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [MAC-002 · Remote action execution](MAC-002/REPORT.md)
 - [MAC-003 · Execution feedback](MAC-003/REPORT.md)
 - [UI-003 · Custom launcher](UI-003/REPORT.md)
+- [UI-005 · Button configuration](UI-005/REPORT.md)
+- [UI-006 · Basic widgets](UI-006/REPORT.md)
