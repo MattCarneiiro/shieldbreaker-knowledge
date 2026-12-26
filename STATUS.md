@@ -1,5 +1,7 @@
 # Engineering status
 
+**Accepted · [UI-008 — Layout Persistence](tasks/UI-008.md)** — Dev passed all 97 Android tests and the [physical SHIELD restart checks](validation/UI-008/REPORT.md). The maintainer accepted the feature. Integration is pending after UI-007.
+
 **Accepted · [UI-007 — Themes](tasks/UI-007.md)** — Dev passed all 89 Android tests and the [physical SHIELD USB check](validation/UI-007/REPORT.md). The maintainer accepted the feature. Integration is pending after UI-006.
 
 **Accepted · [UI-006 — Basic Widgets](tasks/UI-006.md)** — Client 0.16.0 adds Clock, Connection and Host uptime cards to custom pages. It passed all 85 Android tests and the [physical SHIELD checks](validation/UI-006/REPORT.md) over paired USB. All gates were pre-approved by the maintainer. It was submitted in [product PR #126](https://github.com/MattCarneiiro/shieldbreaker/pull/126) and [knowledge PR #21](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/21). Both target main and include UI-004 and UI-005 until those PRs are merged.
