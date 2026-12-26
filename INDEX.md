@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How do deck buttons open Windows applications? | [Open fixed Windows applications](specifications/MAC-005.md)
 How do deck buttons send Windows keyboard shortcuts? | [Fixed keyboard shortcuts](specifications/MAC-004.md)
 How does the tablet remember a deck layout? | [Local deck layout](specifications/UI-008.md)
 How do I change the tablet palette? | [Tablet themes](specifications/UI-007.md)
