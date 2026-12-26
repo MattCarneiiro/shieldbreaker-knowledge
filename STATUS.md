@@ -1,6 +1,10 @@
 # Engineering status
 
-**Active · [UI-003 — Custom Launcher](tasks/UI-003.md)** — Client 0.14.0 passed all 75 Android tests and the [physical SHIELD checks](validation/UI-003/REPORT.md#physical-shield). Navigation preserved the paired USB session, local progress and the last PC result. All six counter requests matched the Host. Review, acceptance and integration remain pending.
+**Accepted · [UI-005 — Button Configuration](tasks/UI-005.md)** — Client 0.15.0 adds configurable PC buttons to custom pages. It passed all 82 Android tests and the [physical SHIELD checks](validation/UI-005/REPORT.md) over paired USB. Acceptance was pre-approved by the maintainer. It was submitted in [product PR #125](https://github.com/MattCarneiiro/shieldbreaker/pull/125) and [knowledge PR #20](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/20). Both target main and include UI-004 until [#124](https://github.com/MattCarneiiro/shieldbreaker/pull/124) and [#19](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/19) are merged.
+
+**Accepted · [UI-004 — Page Management](tasks/UI-004.md)** — The [physical SHIELD checks](validation/UI-004/REPORT.md) passed with the side-by-side Dev installation and a paired USB Host. The maintainer accepted the feature. Integration is pending.
+
+[UI-003 — Custom Launcher](tasks/UI-003.md) reached main in [product PR #123](https://github.com/MattCarneiiro/shieldbreaker/pull/123) and [knowledge PR #18](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/18). Client 0.14.0 passed all 75 Android tests and the [physical SHIELD checks](validation/UI-003/REPORT.md#physical-shield).
 
 [MAC-003](tasks/MAC-003.md) was submitted to main in [product PR #122](https://github.com/MattCarneiiro/shieldbreaker/pull/122) and [knowledge PR #17](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/17). Review MAC-001 and MAC-002 first. The SHIELD displayed 1, then 3 after a PC-only increment and 0 after reset during the [USB checks](validation/MAC-003/REPORT.md#physical-usb-verification).
 
