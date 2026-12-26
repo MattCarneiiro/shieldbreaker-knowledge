@@ -27,3 +27,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [UI-006 · Basic widgets](UI-006/REPORT.md)
 - [MAC-006 · File and directory launch](MAC-006/REPORT.md)
 - [MAC-007 · Authorized scripts](MAC-007/REPORT.md)
+- [MAC-008 · Sequential macros](MAC-008/REPORT.md)
