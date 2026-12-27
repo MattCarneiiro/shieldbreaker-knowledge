@@ -1,6 +1,6 @@
 # DEV-010 · Build execution test plan
 
-Physical tests are pending. None of these checks has run.
+The results from 2026-12-27 are in the [report](REPORT.md). Some steps ran with equivalent test data.
 
 ## Prepare
 
@@ -25,14 +25,14 @@ Start the Host in `--auth` mode, connect the tablet over USB and select `Demo`.
 
 # | Step | Expected | Result
 ---:|---|---|---
-1 | Run `task.list` and `dev.list`. | The entries show their kind. `build.run` starts blocked. | Pending
-2 | Open **Dev → Run a build**, then **Dev → Run a task**. | The first lists `Release` and `Broken`. The second lists only `Slow`. | Pending
-3 | Run `dev.allow task.run` only and run `Release`. | Blocked message. Nothing runs. | Pending
-4 | Run `dev.allow build.run` and run `Release`. | **Passed** with exit code 0 and a duration. | Pending
-5 | Run `Broken`. | **Failed** with exit code 3 and a duration. | Pending
-6 | Start `Slow` as a task, then run `Release`. | A message that another run is in progress. Stop it with `task.stop`. | Pending
-7 | Open **Run a build** after the stopped task. | No **Last result** button, because the latest run is a task. | Pending
-8 | Review every dialog shown. | No path, argument or output appears on the tablet. | Pending
+1 | Run `task.list` and `dev.list`. | The entries show their kind. `build.run` starts blocked. | Passed
+2 | Open **Dev → Run a build**, then **Dev → Run a task**. | The first lists `Release` and `Broken`. The second lists only `Slow`. | Passed
+3 | Run `dev.allow task.run` only and run `Release`. | Blocked message. Nothing runs. | Passed
+4 | Run `dev.allow build.run` and run `Release`. | **Passed** with exit code 0 and a duration. | Passed
+5 | Run `Broken`. | **Failed** with exit code 3 and a duration. | Passed
+6 | Start `Slow` as a task, then run `Release`. | A message that another run is in progress. Stop it with `task.stop`. | Not run
+7 | Open **Run a build** after the stopped task. | No **Last result** button, because the latest run is a task. | Not run
+8 | Review every dialog shown. | No path, argument or output appears on the tablet. | Passed
 
 ## Clean up
 
