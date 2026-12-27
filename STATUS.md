@@ -1,5 +1,7 @@
 # Engineering status
 
+**Accepted · [DEV-002 — Project Selection](tasks/DEV-002.md)** — All 199 Host and 140 Android tests passed. The [physical SHIELD checks](validation/DEV-002/REPORT.md) confirmed name-only selection and clearing on USB reconnect. The maintainer accepted the feature. Integration is pending after MAC-012.
+
 **Accepted · [MAC-012 — Contextual Profiles](tasks/MAC-012.md)** — All 195 Host tests, 136 Android tests and the [physical SHIELD USB checks](validation/MAC-012/REPORT.md) passed. The maintainer accepted the feature. Integration is pending after DEV-001.
 
 **Accepted · [DEV-001 — Workspace Registration](tasks/DEV-001.md)** — All 192 Host and 133 Android tests passed. The Android client is unchanged. The PC owner registers up to eight project folders by name, and nothing about them reaches the tablet yet. The [combined check](validation/DEV-001/REPORT.md#combined-check) ran MAC-009 through DEV-001 together. The [physical SHIELD USB checks](validation/DEV-001/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. It was submitted in [product PR #139](https://github.com/MattCarneiiro/shieldbreaker/pull/139) and [knowledge PR #34](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/34). Integration is pending after MAC-014.
