@@ -1,14 +1,30 @@
 # Engineering status
 
-**Accepted · [MAC-014 — Configuration Import and Export](tasks/MAC-014.md)** — All 156 Host and 133 Android tests passed. Client 0.26.0 exports the deck layout to a JSON file and imports it after a confirmation. The file holds no grants or pairing material. The [physical SHIELD USB checks](validation/MAC-014/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after MAC-013.
+<<<<<<< HEAD
+**Accepted · [MAC-014 — Configuration Import and Export](tasks/MAC-014.md)** — All 156 Host and 133 Android tests passed. Client 0.26.0 exports the deck layout to a JSON file and imports it after a confirmation. The file holds no grants or pairing material. The [physical SHIELD USB checks](validation/MAC-014/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. It was submitted in [product PR #138](https://github.com/MattCarneiiro/shieldbreaker/pull/138) and [knowledge PR #33](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/33). Integration is pending after MAC-013.
 
 **Accepted · [MAC-013 — Dynamic Button State](tasks/MAC-013.md)** — All 156 Host and 111 Android tests passed. Client 0.25.0 marks PC buttons that the Host currently blocks. The Host still checks every request. The [physical SHIELD USB checks](validation/MAC-013/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after MAC-011.
+=======
+<<<<<<< HEAD
+**Accepted · [MAC-013 — Dynamic Button State](tasks/MAC-013.md)** — All 156 Host and 111 Android tests passed. Client 0.25.0 marks PC buttons that the Host currently blocks. The Host still checks every request. The [physical SHIELD USB checks](validation/MAC-013/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. It was submitted in [product PR #137](https://github.com/MattCarneiiro/shieldbreaker/pull/137) and [knowledge PR #32](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/32). Integration is pending after MAC-011.
+>>>>>>> refs/heads/docs/MAC-013-dynamic-button-state
 
 **Accepted · [MAC-011 — Active Window Detection](tasks/MAC-011.md)** — All 153 Host tests passed. The Android client is unchanged. A macro condition and `host.window` read the name of the process in front. That name never reaches the tablet. The [physical SHIELD USB checks](validation/MAC-011/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after MAC-010.
+=======
+<<<<<<< HEAD
+**Accepted · [MAC-011 — Active Window Detection](tasks/MAC-011.md)** — All 153 Host tests passed. The Android client is unchanged. A macro condition and `host.window` read the name of the process in front. That name never reaches the tablet. The [physical SHIELD USB checks](validation/MAC-011/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. It was submitted in [product PR #136](https://github.com/MattCarneiiro/shieldbreaker/pull/136) and [knowledge PR #31](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/31). Integration is pending after MAC-010.
+>>>>>>> refs/heads/docs/MAC-011-active-window-detection
 
 **Accepted · [MAC-010 — Audio and Media Control](tasks/MAC-010.md)** — All 146 Host and 109 Android tests passed. Client 0.24.0 offers six fixed media and volume keys, and each needs its own grant. The [physical SHIELD USB checks](validation/MAC-010/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after MAC-009.
+=======
+<<<<<<< HEAD
+**Accepted · [MAC-010 — Audio and Media Control](tasks/MAC-010.md)** — All 146 Host and 109 Android tests passed. Client 0.24.0 offers six fixed media and volume keys, and each needs its own grant. The [physical SHIELD USB checks](validation/MAC-010/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. It was submitted in [product PR #135](https://github.com/MattCarneiiro/shieldbreaker/pull/135) and [knowledge PR #30](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/30). Integration is pending after MAC-009.
+>>>>>>> refs/heads/docs/MAC-010-audio-media-control
 
 **Accepted · [MAC-009 — Conditional Macros](tasks/MAC-009.md)** — All 133 Host tests passed. The Android client is unchanged. A macro step can check a process, a path or a time window and run one of two branches. The [physical SHIELD USB checks](validation/MAC-009/REPORT.md) confirmed all three conditions and the grant rule. Accepted under the maintainer's standing pre-approval. Integration is pending after MAC-008.
+=======
+**Accepted · [MAC-009 — Conditional Macros](tasks/MAC-009.md)** — All 133 Host tests passed. The Android client is unchanged. A macro step can check a process, a path or a time window and run one of two branches. The [physical SHIELD USB checks](validation/MAC-009/REPORT.md) confirmed all three conditions and the grant rule. Accepted under the maintainer's standing pre-approval. It was submitted in [product PR #134](https://github.com/MattCarneiiro/shieldbreaker/pull/134) and [knowledge PR #29](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/29). Integration is pending after MAC-008.
+>>>>>>> refs/heads/docs/MAC-009-conditional-macros
 
 **Accepted · [MAC-008 — Sequential Macros](tasks/MAC-008.md)** — All 126 Host and 107 Android tests passed. The tablet sends only a slot number. The Host runs the owner's steps in the background, one macro at a time, and every step needs its own grant. The [physical SHIELD USB checks](validation/MAC-008/REPORT.md) opened Calculator and then Notepad, and confirmed the missing-grant, busy, empty and revoked cases. Accepted under the maintainer's standing pre-approval. It was submitted in [product PR #133](https://github.com/MattCarneiiro/shieldbreaker/pull/133) and [knowledge PR #28](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/28). Integration is pending after MAC-007.
 
