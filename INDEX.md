@@ -4,6 +4,12 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How does the tablet run a project build? | [Build execution](specifications/DEV-010.md) and [SHIELD checks](validation/DEV-010/REPORT.md)
+How does the tablet run project tests? | [Test execution](specifications/DEV-009.md) and [SHIELD checks](validation/DEV-009/REPORT.md)
+How does the tablet run a task in a project? | [Authorized tasks](specifications/DEV-008.md) and [SHIELD checks](validation/DEV-008/REPORT.md)
+How does the tablet start or stop a container? | [Docker container control](specifications/DEV-007.md) and [SHIELD checks](validation/DEV-007/REPORT.md)
+How does the tablet list Docker containers? | [Docker container list](specifications/DEV-006.md) and [SHIELD checks](validation/DEV-006/REPORT.md)
+How does the tablet open a project in VS Code? | [Open in VS Code](specifications/DEV-005.md) and [SHIELD checks](validation/DEV-005/REPORT.md)
 How do I check the selected project's current Git branch and changes? | [Selected project Git status](specifications/DEV-003.md)
 How do I select a registered project from the tablet? | [Project selection](specifications/DEV-002.md)
 How can the deck follow the foreground app? | [Contextual deck pages](specifications/MAC-012.md)
