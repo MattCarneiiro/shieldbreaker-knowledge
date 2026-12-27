@@ -1,5 +1,7 @@
 # Engineering status
 
+**Accepted · [DEV-013 — Local Server Monitoring](tasks/DEV-013.md)** — All 371 Host and 242 Android tests passed on client 0.37.0. The paired tablet shows whether the development servers that the PC owner registered are answering. The [physical SHIELD USB checks](validation/DEV-013/REPORT.md) passed, and the report lists what was not tested. The [combined check](validation/DEV-013/REPORT.md#combined-check) ran DEV-005 through DEV-013 together. Accepted under the maintainer's standing pre-approval. Integration is pending after DEV-012.
+
 **Implemented, physical checks incomplete · [DEV-012 — WSL Integration](tasks/DEV-012.md)** — All 319 Host and 222 Android tests passed on client 0.36.0. The paired tablet lists WSL distributions and opens a terminal for one. The [SHIELD checks](validation/DEV-012/REPORT.md) covered the grant and an empty list. No terminal has been opened from the tablet. Integration is pending after DEV-010.
 
 **Accepted · [DEV-010 — Build Execution](tasks/DEV-010.md)** — All 301 Host and 208 Android tests passed on client 0.35.0. The paired tablet runs builds that the PC owner listed and shows **Passed** or **Failed**. The [physical SHIELD USB checks](validation/DEV-010/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after DEV-009.

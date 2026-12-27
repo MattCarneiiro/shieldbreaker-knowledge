@@ -1,6 +1,6 @@
 # DEV-013 · Local server monitoring test plan
 
-Physical tests pending. No check in this plan has been run.
+The results from 2026-12-27 are in the [report](REPORT.md). Some steps ran with equivalent test data.
 
 ## Prepare
 
@@ -45,21 +45,21 @@ Start the Host in `--auth` mode. Checks 1 and 2 need only the PC.
 
 # | Step | Expected | Result
 ---:|---|---|---
-1 | Start the Host. | It warns about entry 7 (`web` listed more than once) and `Bad port`, then prints `Local servers loaded: 6. See server.list.` | Pending
-2 | Run `server.list`. | Six lines in file order with ports and paths. `Web`, `Web health` and `IPv6 only` are up, `Missing page` and `Silent` are unhealthy, `Stopped` is down. | Pending
-3 | Connect the tablet over USB and tap **Dev → Local servers**. Don't grant anything. | Six rows in the same order with **Up**, **Unhealthy** or **Down** in words and a latency except for `Stopped`. No ports or paths. | Pending
-4 | Keep the dialog open and watch the server windows. | New GET lines about every five seconds. The dialog doesn't flicker or jump. | Pending
-5 | Stop the server on 8765, wait, then start it again. | Within about five seconds its three rows show **Down**, then their earlier states. | Pending
-6 | Tap **Refresh** several times. | The dialog stays open and updates. | Pending
-7 | Tap **Close**. Watch the server windows and the **Dev** button for 20 seconds. | No new GET lines. The button stays **Dev**. | Pending
-8 | Open the dialog and press Back. Watch for 20 seconds. | The dialog closes and no new GET lines appear. | Pending
-9 | Open the dialog, press Home, wait 20 seconds and return. | No new GET lines while away. The dialog is closed. | Pending
-10 | Connect again, open the dialog and rotate the tablet. | The dialog closes and the checks stop. | Pending
-11 | Connect again, open the dialog and run `host.exit`. | The dialog closes and nothing reopens. | Pending
-12 | Start the Host, connect, open and close the dialog, then grant `counter.increment` and tap **PC counter +1**. | The counter works as before. | Pending
-13 | Repeat check 3 over Wi-Fi. | The same states appear. | Pending
-14 | Exit the Host. Delete `local-servers.json`, start the Host, run `server.list` and open the dialog. | The command and the dialog explain that no servers are registered. | Pending
-15 | Exit the Host. Put `{` in the file and start the Host. | One `Local servers ignored` warning, and the Host accepts commands. | Pending
+1 | Start the Host. | It warns about entry 7 (`web` listed more than once) and `Bad port`, then prints `Local servers loaded: 6. See server.list.` | Passed
+2 | Run `server.list`. | Six lines in file order with ports and paths. `Web`, `Web health` and `IPv6 only` are up, `Missing page` and `Silent` are unhealthy, `Stopped` is down. | Passed
+3 | Connect the tablet over USB and tap **Dev → Local servers**. Don't grant anything. | Six rows in the same order with **Up**, **Unhealthy** or **Down** in words and a latency except for `Stopped`. No ports or paths. | Passed
+4 | Keep the dialog open and watch the server windows. | New GET lines about every five seconds. The dialog doesn't flicker or jump. | Not run
+5 | Stop the server on 8765, wait, then start it again. | Within about five seconds its three rows show **Down**, then their earlier states. | Passed
+6 | Tap **Refresh** several times. | The dialog stays open and updates. | Passed
+7 | Tap **Close**. Watch the server windows and the **Dev** button for 20 seconds. | No new GET lines. The button stays **Dev**. | Passed
+8 | Open the dialog and press Back. Watch for 20 seconds. | The dialog closes and no new GET lines appear. | Passed
+9 | Open the dialog, press Home, wait 20 seconds and return. | No new GET lines while away. The dialog is closed. | Passed
+10 | Connect again, open the dialog and rotate the tablet. | The dialog closes and the checks stop. | Passed
+11 | Connect again, open the dialog and run `host.exit`. | The dialog closes and nothing reopens. | Passed
+12 | Start the Host, connect, open and close the dialog, then grant `counter.increment` and tap **PC counter +1**. | The counter works as before. | Passed
+13 | Repeat check 3 over Wi-Fi. | The same states appear. | Not run
+14 | Exit the Host. Delete `local-servers.json`, start the Host, run `server.list` and open the dialog. | The command and the dialog explain that no servers are registered. | Partly run
+15 | Exit the Host. Put `{` in the file and start the Host. | One `Local servers ignored` warning, and the Host accepts commands. | Passed
 
 ## Clean up
 
