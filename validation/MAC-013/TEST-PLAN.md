@@ -1,5 +1,7 @@
 # MAC-013 · Physical test plan
 
+The results, including checks that were not run, are in the [report](REPORT.md).
+
 Needs the SHIELD over USB, the updated Host and a Dev build from the same branch. Update the Host first.
 
 1. Add a test page with buttons for **PC counter +1**, **Open Notepad** and an unconfigured **Run PC macro 4**.
