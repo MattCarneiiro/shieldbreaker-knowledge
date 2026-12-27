@@ -1,5 +1,7 @@
 # Engineering status
 
+**Accepted · [DEV-001 — Workspace Registration](tasks/DEV-001.md)** — All 192 Host and 133 Android tests passed. The Android client is unchanged. The PC owner registers up to eight project folders by name, and nothing about them reaches the tablet yet. The [combined check](validation/DEV-001/REPORT.md#combined-check) ran MAC-009 through DEV-001 together. The [physical SHIELD USB checks](validation/DEV-001/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after MAC-014.
+
 **Accepted · [MAC-014 — Configuration Import and Export](tasks/MAC-014.md)** — All 156 Host and 133 Android tests passed. Client 0.26.0 exports the deck layout to a JSON file and imports it after a confirmation. The file holds no grants or pairing material. The [physical SHIELD USB checks](validation/MAC-014/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after MAC-013.
 
 **Accepted · [MAC-013 — Dynamic Button State](tasks/MAC-013.md)** — All 156 Host and 111 Android tests passed. Client 0.25.0 marks PC buttons that the Host currently blocks. The Host still checks every request. The [physical SHIELD USB checks](validation/MAC-013/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after MAC-011.

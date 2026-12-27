@@ -15,3 +15,19 @@ Checked on 2026-12-26 with the Host built from the feature branch. The tablet ra
 One captured list showed the entries in reverse order. Sixteen direct runs without the capture script all used the file order, so the script caused the difference.
 
 The test folder, configuration and USB mapping were removed.
+
+## Combined check
+
+Checked on 2026-12-26 with the Host and ShieldBreaker Dev 0.26.0 built from this branch, which contains MAC-009 through MAC-014. It covers only behavior that depends on more than one of these features.
+
+| Check | Observed behavior |
+| --- | --- |
+| Startup | The Host loaded one macro and one workspace. `workspace.list` and `host.window` were both available. |
+| Imported buttons | Importing a file restored a macro, a mute and a counter button. The tablet then connected without pairing again. |
+| Marks | All three buttons were locked. After two grants, only mute stayed locked. |
+| Macro grants | Without the mute grant, the macro did not start and the console listed `media.mute`. |
+| Notepad in front | The macro muted Windows and unmuted it about two seconds later. |
+| Another window in front | The macro increased the counter and sent no media key. |
+| Header | **Pages**, **Theme** and **Layout** fit in both orientations. |
+
+The original layout was imported again. The test files, configuration and USB mapping were removed.
