@@ -1,5 +1,7 @@
 # Engineering status
 
+**Accepted · [DEV-008 — Authorized Task Execution](tasks/DEV-008.md)** — All 297 Host and 200 Android tests passed on client 0.33.0. The paired tablet runs commands that the PC owner listed for the selected project. The [physical SHIELD USB checks](validation/DEV-008/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after DEV-007.
+
 **Implemented, physical checks pending · [DEV-007 — Docker Container Control](tasks/DEV-007.md)** — All 250 Host and 176 Android tests passed on client 0.32.0. The tablet can start, stop or restart a listed container after a confirmation. Automated tests cover it with a fake engine. [Nothing has run against a real Docker engine](validation/DEV-007/REPORT.md). Integration is pending after DEV-006.
 
 **Implemented, physical checks incomplete · [DEV-006 — Docker Container Listing](tasks/DEV-006.md)** — All 231 Host and 164 Android tests passed on client 0.31.0. The paired tablet lists local Docker containers, read only. The [SHIELD checks](validation/DEV-006/REPORT.md) covered the grant and a closed Docker Desktop. No list from a real Docker engine has been checked. Integration is pending after DEV-005.

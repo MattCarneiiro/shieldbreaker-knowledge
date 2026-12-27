@@ -1,6 +1,6 @@
 # DEV-008 · Authorized task execution test plan
 
-Physical tests are pending. None of these checks has run.
+The results from 2026-12-27 are in the [report](REPORT.md). Some steps ran with equivalent test data.
 
 ## Prepare
 
@@ -38,24 +38,24 @@ Start the Host in `--auth` mode and connect the tablet over USB.
 
 # | Step | Expected | Result
 ---:|---|---|---
-1 | Read the startup output. | Warnings for the duplicate `echo`, `Special` and `Missing`, then `Tasks loaded: 4. See task.list.` | Pending
-2 | Run `task.list`, `task.output` and `dev.list`. | Four tasks with programs and args, `Nothing has run yet.` and `task.run [blocked]`. | Pending
-3 | On the tablet, open **Dev → Run a task** with no project selected. | It asks to select a project. | Pending
-4 | Select `Empty` and open it again. | It says that no tasks are configured. | Pending
-5 | Select `Demo`, open it, choose `Echo` and tap **Cancel**. | Names `Echo`, `Fail`, `Slow` and `Ping` in order. Nothing runs. | Pending
-6 | Choose `Echo` and **Run** without a grant. | Blocked message. Nothing runs. | Pending
-7 | Run `dev.allow task.run`, then run `Echo` from the tablet. | Succeeded with exit code 0. `task.output` shows `first=[two words]` and the project folder. | Pending
-8 | Run `Fail`. | Failed with exit code 3. | Pending
-9 | Run `Ping`. | Succeeded. `task.output` shows the ping replies. | Pending
-10 | Run `Slow`. Tap **OK**, then try to run `Echo`. | Running, then a message that another run is in progress. | Pending
-11 | Open the list, tap **Last result**, then **Refresh** after about one minute. | Running changes to Succeeded. `done.txt` exists in the project. Delete it. | Pending
-12 | Run `Slow`, type `task.stop` and tap **Refresh**. Wait 70 seconds. | Stopped on the PC, without an exit code. `done.txt` doesn't appear. | Pending
-13 | Run `Slow` and type `host.exit`. Wait 70 seconds. | The tablet closes its dialog and reconnects or disconnects. `done.txt` doesn't appear and no `ping.exe` from the task remains. | Pending
-14 | Start the Host again, allow `task.run`, run `Slow` and close the console window. Wait 70 seconds. | `done.txt` doesn't appear. | Pending
-15 | Start the Host, select `Demo` and open the list. | No **Last result** button, and `task.run` is blocked again. | Pending
-16 | Open the list, then disconnect. | The dialog closes. | Pending
-17 | Review every dialog shown. | No path, argument or output appears on the tablet. | Pending
-18 | Rename the `project` folder, run a task from an open confirmation dialog, then restore it. | It asks to select a project. Nothing runs. | Pending
+1 | Read the startup output. | Warnings for the duplicate `echo`, `Special` and `Missing`, then `Tasks loaded: 4. See task.list.` | Passed
+2 | Run `task.list`, `task.output` and `dev.list`. | Four tasks with programs and args, `Nothing has run yet.` and `task.run [blocked]`. | Passed
+3 | On the tablet, open **Dev → Run a task** with no project selected. | It asks to select a project. | Passed
+4 | Select `Empty` and open it again. | It says that no tasks are configured. | Passed
+5 | Select `Demo`, open it, choose `Echo` and tap **Cancel**. | Names `Echo`, `Fail`, `Slow` and `Ping` in order. Nothing runs. | Passed
+6 | Choose `Echo` and **Run** without a grant. | Blocked message. Nothing runs. | Passed
+7 | Run `dev.allow task.run`, then run `Echo` from the tablet. | Succeeded with exit code 0. `task.output` shows `first=[two words]` and the project folder. | Passed
+8 | Run `Fail`. | Failed with exit code 3. | Passed
+9 | Run `Ping`. | Succeeded. `task.output` shows the ping replies. | Not run
+10 | Run `Slow`. Tap **OK**, then try to run `Echo`. | Running, then a message that another run is in progress. | Passed
+11 | Open the list, tap **Last result**, then **Refresh** after about one minute. | Running changes to Succeeded. `done.txt` exists in the project. Delete it. | Passed
+12 | Run `Slow`, type `task.stop` and tap **Refresh**. Wait 70 seconds. | Stopped on the PC, without an exit code. `done.txt` doesn't appear. | Passed
+13 | Run `Slow` and type `host.exit`. Wait 70 seconds. | The tablet closes its dialog and reconnects or disconnects. `done.txt` doesn't appear and no `ping.exe` from the task remains. | Passed
+14 | Start the Host again, allow `task.run`, run `Slow` and close the console window. Wait 70 seconds. | `done.txt` doesn't appear. | Passed
+15 | Start the Host, select `Demo` and open the list. | No **Last result** button, and `task.run` is blocked again. | Passed
+16 | Open the list, then disconnect. | The dialog closes. | Passed
+17 | Review every dialog shown. | No path, argument or output appears on the tablet. | Passed
+18 | Rename the `project` folder, run a task from an open confirmation dialog, then restore it. | It asks to select a project. Nothing runs. | Not run
 
 The 30-minute limit is covered by an automated test with a short limit. To check it on hardware, raise the `ping` count in `slow.cmd` above 1800 and wait for **Timed out**.
 

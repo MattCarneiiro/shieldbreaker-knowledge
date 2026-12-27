@@ -37,3 +37,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [DEV-005 · Open in VS Code](DEV-005/REPORT.md)
 - [DEV-006 · Docker container list](DEV-006/REPORT.md)
 - [DEV-007 · Docker container control](DEV-007/REPORT.md)
+- [DEV-008 · Authorized tasks](DEV-008/REPORT.md)
