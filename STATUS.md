@@ -1,5 +1,7 @@
 # Engineering status
 
+**Implemented, physical checks pending · [DEV-007 — Docker Container Control](tasks/DEV-007.md)** — All 250 Host and 176 Android tests passed on client 0.32.0. The tablet can start, stop or restart a listed container after a confirmation. Automated tests cover it with a fake engine. [Nothing has run against a real Docker engine](validation/DEV-007/REPORT.md). Integration is pending after DEV-006.
+
 **Implemented, physical checks incomplete · [DEV-006 — Docker Container Listing](tasks/DEV-006.md)** — All 231 Host and 164 Android tests passed on client 0.31.0. The paired tablet lists local Docker containers, read only. The [SHIELD checks](validation/DEV-006/REPORT.md) covered the grant and a closed Docker Desktop. No list from a real Docker engine has been checked. Integration is pending after DEV-005.
 
 **Accepted · [DEV-005 — VS Code Integration](tasks/DEV-005.md)** — All 215 Host and 156 Android tests passed on client 0.30.0. The paired tablet opens its selected project in VS Code on the PC. The [physical SHIELD USB checks](validation/DEV-005/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after DEV-003.
