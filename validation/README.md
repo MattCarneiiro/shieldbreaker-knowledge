@@ -28,3 +28,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [MAC-006 · File and directory launch](MAC-006/REPORT.md)
 - [MAC-007 · Authorized scripts](MAC-007/REPORT.md)
 - [MAC-008 · Sequential macros](MAC-008/REPORT.md)
+- [MAC-009 · Conditional macros](MAC-009/REPORT.md)

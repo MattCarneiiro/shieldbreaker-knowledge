@@ -17,4 +17,4 @@ ShieldBreaker Dev was updated in place on the SHIELD Tablet K1 (API 24) and auth
 | One at a time | During macro 2's 6-second pause, a tap on slot 1 reported **Could not run**, and the console said macro 2 was still running. |
 | Revocation during a pause | After `action.revoke counter.increment`, macro 2 stopped at step 3 as blocked. |
 
-The Host exited normally and the USB mapping was removed. The Calculator and Notepad windows opened by the test were closed. Calculator's suspended process remained without a window, which is normal for that app. The test configuration and deck page were deleted, and the device rotation settings were restored.
+The Host exited normally and the USB mapping was removed. The Notepad window opened by the test was closed. The Calculator window was left open by mistake and closed later, during the MAC-009 cleanup. Windows hosts Calculator's window in another process, so the first cleanup check missed it. The test configuration and deck page were deleted, and the device rotation settings were restored.
