@@ -1,5 +1,7 @@
 # Engineering status
 
+**Accepted · [MAC-014 — Configuration Import and Export](tasks/MAC-014.md)** — All 156 Host and 133 Android tests passed. Client 0.26.0 exports the deck layout to a JSON file and imports it after a confirmation. The file holds no grants or pairing material. The [physical SHIELD USB checks](validation/MAC-014/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after MAC-013.
+
 **Accepted · [MAC-013 — Dynamic Button State](tasks/MAC-013.md)** — All 156 Host and 111 Android tests passed. Client 0.25.0 marks PC buttons that the Host currently blocks. The Host still checks every request. The [physical SHIELD USB checks](validation/MAC-013/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after MAC-011.
 
 **Accepted · [MAC-011 — Active Window Detection](tasks/MAC-011.md)** — All 153 Host tests passed. The Android client is unchanged. A macro condition and `host.window` read the name of the process in front. That name never reaches the tablet. The [physical SHIELD USB checks](validation/MAC-011/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after MAC-010.

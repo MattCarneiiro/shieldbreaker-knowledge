@@ -17,4 +17,6 @@ Checked on 2026-12-26 with ShieldBreaker Dev 0.23.0 built from the feature branc
 
 This picker ignores taps sent by ADB, so files were selected with the keyboard. Importing by finger still needs a check. When a name already existed, the picker created a second file instead of offering to replace it.
 
-Not tested: overwriting a file, closing the import picker without a choice, reconnecting after an import, a long page name on the tablet, relaunching after each rejected file, and moving files between Dev and ShieldBreaker. The test files were deleted and the picker's storage setting was restored.
+The later [combined check](../DEV-001/REPORT.md#combined-check) reconnected after an import without pairing again.
+
+Not tested: overwriting a file, closing the import picker without a choice, a long page name on the tablet, relaunching after each rejected file, and moving files between Dev and ShieldBreaker. The test files were deleted and the picker's storage setting was restored.
