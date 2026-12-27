@@ -1,5 +1,7 @@
 # Engineering status
 
+**Accepted · [DEV-003 — Git Status and Branch](tasks/DEV-003.md)** — All 203 Host tests, 144 Android tests and the [physical SHIELD USB checks](validation/DEV-003/REPORT.md) passed. The maintainer accepted the feature. Integration is pending after DEV-002.
+
 **Accepted · [DEV-002 — Project Selection](tasks/DEV-002.md)** — All 199 Host and 140 Android tests passed. The [physical SHIELD checks](validation/DEV-002/REPORT.md) confirmed name-only selection and clearing on USB reconnect. The maintainer accepted the feature. Integration is pending after MAC-012.
 
 **Accepted · [MAC-012 — Contextual Profiles](tasks/MAC-012.md)** — All 195 Host tests, 136 Android tests and the [physical SHIELD USB checks](validation/MAC-012/REPORT.md) passed. The maintainer accepted the feature. Integration is pending after DEV-001.

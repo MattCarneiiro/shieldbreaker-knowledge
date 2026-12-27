@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How do I check the selected project's current Git branch and changes? | [Selected project Git status](specifications/DEV-003.md)
 How do I select a registered project from the tablet? | [Project selection](specifications/DEV-002.md)
 How can the deck follow the foreground app? | [Contextual deck pages](specifications/MAC-012.md)
 How does the Host register project folders? | [Developer workspaces](specifications/DEV-001.md) and [SHIELD checks](validation/DEV-001/REPORT.md)
