@@ -31,3 +31,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [MAC-009 · Conditional macros](MAC-009/REPORT.md)
 - [MAC-010 · Audio and media keys](MAC-010/REPORT.md)
 - [MAC-011 · Active window detection](MAC-011/REPORT.md)
+- [MAC-013 · Dynamic button state](MAC-013/REPORT.md)

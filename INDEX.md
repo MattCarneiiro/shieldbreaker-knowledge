@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How do deck buttons show what the Host allows? | [Allowed actions on buttons](specifications/MAC-013.md) and [SHIELD checks](validation/MAC-013/REPORT.md)
 How does a macro check the window in front? | [Foreground process check](specifications/MAC-011.md) and [SHIELD checks](validation/MAC-011/REPORT.md)
 How do deck buttons control PC audio and media? | [Media and volume keys](specifications/MAC-010.md) and [SHIELD checks](validation/MAC-010/REPORT.md)
 How does a macro choose between actions? | [Conditional macro steps](specifications/MAC-009.md) and [SHIELD checks](validation/MAC-009/REPORT.md)
