@@ -1,5 +1,7 @@
 # Engineering status
 
+**Accepted · [MAC-013 — Dynamic Button State](tasks/MAC-013.md)** — All 156 Host and 111 Android tests passed. Client 0.25.0 marks PC buttons that the Host currently blocks. The Host still checks every request. The [physical SHIELD USB checks](validation/MAC-013/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after MAC-011.
+
 **Accepted · [MAC-011 — Active Window Detection](tasks/MAC-011.md)** — All 153 Host tests passed. The Android client is unchanged. A macro condition and `host.window` read the name of the process in front. That name never reaches the tablet. The [physical SHIELD USB checks](validation/MAC-011/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after MAC-010.
 
 **Accepted · [MAC-010 — Audio and Media Control](tasks/MAC-010.md)** — All 146 Host and 109 Android tests passed. Client 0.24.0 offers six fixed media and volume keys, and each needs its own grant. The [physical SHIELD USB checks](validation/MAC-010/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after MAC-009.
