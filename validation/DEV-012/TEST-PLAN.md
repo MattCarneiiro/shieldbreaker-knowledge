@@ -1,6 +1,6 @@
 # DEV-012 · WSL integration test plan
 
-None of these physical checks have been run yet.
+The results from 2026-12-27 are in the [report](REPORT.md). Some steps ran with equivalent test data.
 
 ## Prepare
 
@@ -15,8 +15,8 @@ Start the Host in `--auth` mode and connect over USB.
 
 # | Step | Expected | Result
 ---:|---|---|---
-1 | Tap **Dev → WSL** without a grant. | The tablet says it is blocked on the PC. | Not run
-2 | Run `dev.list`, then `dev.allow wsl.read`. Open **WSL**. | `wsl.read` and `wsl.open` are listed. The names, versions and default match the reference. All show **Stopped**, `docker-desktop` entries are absent, and `wsl --list --running` still shows none of the listed ones. | Not run
+1 | Tap **Dev → WSL** without a grant. | The tablet says it is blocked on the PC. | Passed
+2 | Run `dev.list`, then `dev.allow wsl.read`. Open **WSL**. | `wsl.read` and `wsl.open` are listed. The names, versions and default match the reference. All show **Stopped**, `docker-desktop` entries are absent, and `wsl --list --running` still shows none of the listed ones. | Partly run
 3 | Start one distribution on the PC and tap **Refresh**. | Only that one shows **Running**. | Not run
 4 | Tap a distribution and **Open** without the second grant. | The tablet says it is blocked. No window opens. | Not run
 5 | Run `dev.allow wsl.open`. Tap a stopped distribution, then **Cancel**. | No window opens and the distribution stays stopped. | Not run
