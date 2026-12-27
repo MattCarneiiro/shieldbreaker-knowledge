@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How do deck buttons open files and folders on the PC? | [Host-configured targets](specifications/MAC-006.md) and [SHIELD checks](validation/MAC-006/REPORT.md)
 How do deck buttons open Windows applications? | [Open fixed Windows applications](specifications/MAC-005.md)
 How do deck buttons send Windows keyboard shortcuts? | [Fixed keyboard shortcuts](specifications/MAC-004.md)
 How does the tablet remember a deck layout? | [Local deck layout](specifications/UI-008.md)
