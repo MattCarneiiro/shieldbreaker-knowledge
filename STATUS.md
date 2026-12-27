@@ -1,5 +1,7 @@
 # Engineering status
 
+**Accepted · [MAC-005 — Application Launch](tasks/MAC-005.md)** — All 96 Host and 101 Android tests passed. The [physical SHIELD USB checks](validation/MAC-005/REPORT.md) confirmed both Windows launches. The maintainer accepted the feature. It was submitted in [product PR #130](https://github.com/MattCarneiiro/shieldbreaker/pull/130) and [knowledge PR #25](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/25). Integration is pending after MAC-004.
+
 **Accepted · [MAC-004 — Keyboard Shortcuts](tasks/MAC-004.md)** — The implementation is stacked on UI-008. All 91 Host tests and 99 Android tests passed. The [physical SHIELD and Notepad checks](validation/MAC-004/REPORT.md) passed over USB. The maintainer accepted the feature. Integration is pending after UI-008.
 
 **Accepted · [UI-008 — Layout Persistence](tasks/UI-008.md)** — Dev passed all 97 Android tests and the [physical SHIELD restart checks](validation/UI-008/REPORT.md). The maintainer accepted the feature. Integration is pending after UI-007.
