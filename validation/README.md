@@ -33,3 +33,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [MAC-011 · Active window detection](MAC-011/REPORT.md)
 - [MAC-013 · Dynamic button state](MAC-013/REPORT.md)
 - [MAC-014 · Layout import and export](MAC-014/REPORT.md)
+- [DEV-001 · Workspace registration](DEV-001/REPORT.md)

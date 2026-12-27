@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How does the Host register project folders? | [Developer workspaces](specifications/DEV-001.md) and [SHIELD checks](validation/DEV-001/REPORT.md)
 How do I move a deck layout to a file? | [Deck layout file](specifications/MAC-014.md) and [SHIELD checks](validation/MAC-014/REPORT.md)
 How do deck buttons show what the Host allows? | [Allowed actions on buttons](specifications/MAC-013.md) and [SHIELD checks](validation/MAC-013/REPORT.md)
 How does a macro check the window in front? | [Foreground process check](specifications/MAC-011.md) and [SHIELD checks](validation/MAC-011/REPORT.md)
