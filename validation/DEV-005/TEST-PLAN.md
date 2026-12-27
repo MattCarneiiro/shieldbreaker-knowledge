@@ -31,7 +31,7 @@ Start the Host in `--auth` mode from a normal terminal and connect the paired ta
 3 | Run `dev.allow vscode.open`. Clear the project selection and tap the tool again. | The tablet asks to choose a project under Projects. Nothing opens. | Pending
 4 | Select `Alpha` and tap the tool. | A notice names `Alpha`. VS Code opens the `alpha project` folder. Note whether the window comes to the front. | Pending
 5 | Look at the VS Code window. | It asks for Workspace Trust for the new folder, unless trust is off or a parent folder is already trusted. | Pending
-6 | Look at the Host console. | The Host line names `Alpha` and no path. Note any output that VS Code itself adds. | Pending
+6 | Look at the Host console. | The Host line names `Alpha` and no path. VS Code adds no lines of its own. | Pending
 7 | With that window still open, tap the tool again. | VS Code keeps one window for the folder. | Pending
 8 | Select `Beta` and tap the tool. | VS Code opens `beta`. | Pending
 9 | Close the `beta` window. Rename the `beta` folder and tap the tool. Restore the name. | The tablet asks to choose a project. Nothing opens. | Pending
