@@ -1,5 +1,7 @@
 # Engineering status
 
+**Accepted · [MAC-004 — Keyboard Shortcuts](tasks/MAC-004.md)** — The implementation is stacked on UI-008. All 91 Host tests and 99 Android tests passed. The [physical SHIELD and Notepad checks](validation/MAC-004/REPORT.md) passed over USB. The maintainer accepted the feature. Integration is pending after UI-008.
+
 **Accepted · [UI-008 — Layout Persistence](tasks/UI-008.md)** — Dev passed all 97 Android tests and the [physical SHIELD restart checks](validation/UI-008/REPORT.md). The maintainer accepted the feature. Integration is pending after UI-007.
 
 **Accepted · [UI-007 — Themes](tasks/UI-007.md)** — Dev passed all 89 Android tests and the [physical SHIELD USB check](validation/UI-007/REPORT.md). The maintainer accepted the feature. Integration is pending after UI-006.
