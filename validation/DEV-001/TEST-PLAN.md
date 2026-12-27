@@ -1,6 +1,6 @@
 # DEV-001 · Workspace registration test plan
 
-State: NOT_TESTED. This checklist is for the serialized physical test queue. Automated results are in the [task](../../tasks/DEV-001.md).
+The results, including checks that were not run, are in the [report](REPORT.md).
 
 ## Prepare
 
@@ -30,14 +30,14 @@ Start the Host in `--auth` mode. Checks 1 to 5 need only the PC. Check 6 needs t
 
 # | Step | Expected | Result
 ---:|---|---|---
-1 | Start the Host. | It prints four warnings, for entry 3, `Notes`, `Drive` and `Gone`, then `Workspaces loaded: 2. See workspace.list.` | NOT_TESTED
-2 | Run `workspace.list`. | It shows `Alpha` and then `Beta project`, each with its path. | NOT_TESTED
-3 | Rename the `beta` folder and run `workspace.list`. Restore the name and run it again. | `Beta project` ends with `[missing]` the first time only. The Host isn't restarted. | NOT_TESTED
-4 | Run `action.list`, then `action.allow Alpha`. | No workspace appears as an action. The second command is unknown. | NOT_TESTED
-5 | Try `workspace.list Alpha`. | The command is unknown and prints the available commands. | NOT_TESTED
-6 | Connect the paired tablet over USB. Grant `counter.increment` and tap **PC counter +1**. Look through the deck and the button editor. | The connection and counter work as before. No workspace name or path appears on the tablet. | NOT_TESTED
-7 | Exit the Host. Replace the file content with `{`. Start the Host. | It prints one `Workspaces ignored` warning and still accepts commands. | NOT_TESTED
-8 | Exit the Host. Delete the file. Start the Host and run `workspace.list`. | Startup prints nothing about workspaces. The command says that none are registered. | NOT_TESTED
+1 | Start the Host. | It prints four warnings, for entry 3, `Notes`, `Drive` and `Gone`, then `Workspaces loaded: 2. See workspace.list.` | See report
+2 | Run `workspace.list`. | It shows `Alpha` and then `Beta project`, each with its path. | See report
+3 | Rename the `beta` folder and run `workspace.list`. Restore the name and run it again. | `Beta project` ends with `[missing]` the first time only. The Host isn't restarted. | See report
+4 | Run `action.list`, then `action.allow Alpha`. | No workspace appears as an action. The second command is unknown. | See report
+5 | Try `workspace.list Alpha`. | The command is unknown and prints the available commands. | See report
+6 | Connect the paired tablet over USB. Grant `counter.increment` and tap **PC counter +1**. Look through the deck and the button editor. | The connection and counter work as before. No workspace name or path appears on the tablet. | See report
+7 | Exit the Host. Replace the file content with `{`. Start the Host. | It prints one `Workspaces ignored` warning and still accepts commands. | See report
+8 | Exit the Host. Delete the file. Start the Host and run `workspace.list`. | Startup prints nothing about workspaces. The command says that none are registered. | See report
 
 ## Clean up
 
