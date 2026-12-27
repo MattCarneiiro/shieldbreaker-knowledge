@@ -5,6 +5,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 Question | Starting point
 ---|---
 How do I manage deck pages? | [Deck pages](specifications/UI-004.md)
+How do I add widgets to a page? | [Basic widgets](specifications/UI-006.md) and [SHIELD checks](validation/UI-006/REPORT.md)
 How do I configure deck buttons? | [Button configuration](specifications/UI-005.md) and [SHIELD checks](validation/UI-005/REPORT.md)
 What comes next? | [Roadmap](ROADMAP.md)
 How does the local host work? | [Console contract](specifications/FND-001.md) and [checks](validation/FND-001/REPORT.md)
