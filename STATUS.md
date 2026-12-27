@@ -1,5 +1,7 @@
 # Engineering status
 
+**Accepted · [DEV-005 — VS Code Integration](tasks/DEV-005.md)** — All 215 Host and 156 Android tests passed on client 0.30.0. The paired tablet opens its selected project in VS Code on the PC. The [physical SHIELD USB checks](validation/DEV-005/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. Integration is pending after DEV-003.
+
 **Accepted · [DEV-003 — Git Status and Branch](tasks/DEV-003.md)** — All 203 Host tests, 144 Android tests and the [physical SHIELD USB checks](validation/DEV-003/REPORT.md) passed. The maintainer accepted the feature. Integration is pending after DEV-002.
 
 **Accepted · [DEV-002 — Project Selection](tasks/DEV-002.md)** — All 199 Host and 140 Android tests passed. The [physical SHIELD checks](validation/DEV-002/REPORT.md) confirmed name-only selection and clearing on USB reconnect. The maintainer accepted the feature. Integration is pending after MAC-012.
