@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How does the tablet remember a deck layout? | [Local deck layout](specifications/UI-008.md)
 How do I change the tablet palette? | [Tablet themes](specifications/UI-007.md)
 How do I manage deck pages? | [Deck pages](specifications/UI-004.md)
 How do I add widgets to a page? | [Basic widgets](specifications/UI-006.md) and [SHIELD checks](validation/UI-006/REPORT.md)
