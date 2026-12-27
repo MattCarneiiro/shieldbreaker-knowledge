@@ -26,3 +26,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [UI-005 · Button configuration](UI-005/REPORT.md)
 - [UI-006 · Basic widgets](UI-006/REPORT.md)
 - [MAC-006 · File and directory launch](MAC-006/REPORT.md)
+- [MAC-007 · Authorized scripts](MAC-007/REPORT.md)
