@@ -1,5 +1,7 @@
 # Engineering status
 
+**Implemented, physical checks incomplete · [DEV-006 — Docker Container Listing](tasks/DEV-006.md)** — All 231 Host and 164 Android tests passed on client 0.31.0. The paired tablet lists local Docker containers, read only. The [SHIELD checks](validation/DEV-006/REPORT.md) covered the grant and a closed Docker Desktop. No list from a real Docker engine has been checked. It was submitted in [product PR #144](https://github.com/MattCarneiiro/shieldbreaker/pull/144) and [knowledge PR #39](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/39). Integration is pending after DEV-005.
+
 **Accepted · [DEV-005 — VS Code Integration](tasks/DEV-005.md)** — All 215 Host and 156 Android tests passed on client 0.30.0. The paired tablet opens its selected project in VS Code on the PC. The [physical SHIELD USB checks](validation/DEV-005/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. It was submitted in [product PR #143](https://github.com/MattCarneiiro/shieldbreaker/pull/143) and [knowledge PR #38](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/38). Integration is pending after DEV-003.
 
 **Accepted · [DEV-003 — Git Status and Branch](tasks/DEV-003.md)** — All 203 Host tests, 144 Android tests and the [physical SHIELD USB checks](validation/DEV-003/REPORT.md) passed. The maintainer accepted the feature. Integration is pending after DEV-002.
