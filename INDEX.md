@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How does the tablet handle several agent sessions? | [Multiple agent sessions](specifications/AI-010.md) and [SHIELD checks](validation/AI-010/REPORT.md)
 How does the tablet continue a Claude Code session? | [Claude Code sessions](specifications/AI-009.md) and [SHIELD checks](validation/AI-009/REPORT.md)
 How does the Host run Claude Code? | [Claude Code adapter](specifications/AI-008.md) and [SHIELD checks](validation/AI-008/REPORT.md)
 How does the tablet stop an agent? | [Operation cancellation](specifications/AI-007.md) and [SHIELD checks](validation/AI-007/REPORT.md)

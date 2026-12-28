@@ -52,3 +52,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [AI-007 · Operation cancellation](AI-007/REPORT.md)
 - [AI-008 · Claude Code adapter](AI-008/REPORT.md)
 - [AI-009 · Claude Code sessions](AI-009/REPORT.md)
+- [AI-010 · Multiple session management](AI-010/REPORT.md)
