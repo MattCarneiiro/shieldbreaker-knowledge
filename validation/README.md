@@ -50,3 +50,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [AI-005 · Event streaming](AI-005/REPORT.md)
 - [AI-006 · Execution state](AI-006/REPORT.md)
 - [AI-007 · Operation cancellation](AI-007/REPORT.md)
+- [AI-008 · Claude Code adapter](AI-008/REPORT.md)
