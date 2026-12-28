@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+What did the validation correct? | [Regression fixes](specifications/QA-005.md) and [SHIELD checks](validation/QA-005/REPORT.md)
 How does the app run on the tablet? | [Hardware validation](specifications/QA-004.md) and [SHIELD checks](validation/QA-004/REPORT.md)
 How does the connection behave when the link breaks? | [Connectivity validation](specifications/QA-002.md) and [SHIELD checks](validation/QA-002/REPORT.md)
 Where is the user documentation? | [User documentation](specifications/QA-006.md) and [test plan](validation/QA-006/TEST-PLAN.md)

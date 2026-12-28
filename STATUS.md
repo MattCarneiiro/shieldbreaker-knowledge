@@ -1,5 +1,7 @@
 # Engineering status
 
+**Accepted · [QA-005 — Regression Fixes](tasks/QA-005.md)** — All 789 Host and 459 Android tests passed. Two tests no longer depend on the speed of the PC, and the troubleshooting page covers WPA3 and a restarted tablet. The [checks](validation/QA-005/REPORT.md) list what was not tested. Accepted under the maintainer's standing pre-approval. It was submitted in [product PR #168](https://github.com/MattCarneiiro/shieldbreaker/pull/168) and [knowledge PR #65](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/65). Integration is pending after QA-006.
+
 **In progress · [QA-004 — Hardware Validation](tasks/QA-004.md)** — The [measurements](validation/QA-004/REPORT.md) met every limit except the charge, which falls on a USB port of the PC. Checks that need Docker, a WSL distribution, Claude Code and four fingers are open. This feature has no product code. It was submitted in [knowledge PR #64](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/64).
 
 **In progress · [QA-002 — Connectivity Validation](tasks/QA-002.md)** — The [USB and Wi-Fi checks](validation/QA-002/REPORT.md) passed, with a session of over 30 minutes. A real unplugged cable and the sleep of the PC are open. This feature has no product code. It was submitted in [knowledge PR #63](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/63).
