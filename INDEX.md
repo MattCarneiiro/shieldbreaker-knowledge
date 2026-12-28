@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How is a release made and installed? | [Release v0.1](specifications/REL-001.md) and [SHIELD checks](validation/REL-001/REPORT.md)
 How do I see what changed in the selected project? | [Git changes](specifications/DEV-004.md) and [SHIELD checks](validation/DEV-004/REPORT.md)
 What did the validation correct? | [Regression fixes](specifications/QA-005.md) and [SHIELD checks](validation/QA-005/REPORT.md)
 How does the app run on the tablet? | [Hardware validation](specifications/QA-004.md) and [SHIELD checks](validation/QA-004/REPORT.md)
