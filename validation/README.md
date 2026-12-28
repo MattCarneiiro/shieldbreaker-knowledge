@@ -59,3 +59,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [QA-001 · Integration tests](QA-001/REPORT.md)
 - [QA-003 · Security validation](QA-003/REPORT.md)
 - [QA-006 · User documentation](QA-006/TEST-PLAN.md)
+- [QA-002 · Connectivity validation](QA-002/REPORT.md)
