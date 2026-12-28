@@ -54,3 +54,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [AI-009 · Claude Code sessions](AI-009/REPORT.md)
 - [AI-010 · Multiple session management](AI-010/REPORT.md)
 - [AI-011 · Agent notifications](AI-011/REPORT.md)
+- [AI-012 · Code changes viewer](AI-012/REPORT.md)
