@@ -34,3 +34,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [MAC-013 · Dynamic button state](MAC-013/REPORT.md)
 - [MAC-014 · Layout import and export](MAC-014/REPORT.md)
 - [DEV-001 · Workspace registration](DEV-001/REPORT.md)
+- [DEV-005 · Open in VS Code](DEV-005/REPORT.md)
