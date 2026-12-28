@@ -1,5 +1,7 @@
 # Engineering status
 
+**In progress · [QA-002 — Connectivity Validation](tasks/QA-002.md)** — The [USB and Wi-Fi checks](validation/QA-002/REPORT.md) passed, with a session of over 30 minutes. A real unplugged cable and the sleep of the PC are open. This feature has no product code.
+
 **Implemented, physical checks incomplete · [QA-006 — User Documentation](tasks/QA-006.md)** — All 789 Host and 459 Android tests passed. The product has a user guide in `docs/`, from installation to troubleshooting. Nobody has followed it from a clean start yet. It was submitted in [product PR #167](https://github.com/MattCarneiiro/shieldbreaker/pull/167) and [knowledge PR #62](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/62). Integration is pending after QA-003.
 
 **Accepted · [QA-003 — Security Validation](tasks/QA-003.md)** — All 780 Host and 459 Android tests passed. A threat model and abuse tests led to seven corrected defects. The [physical SHIELD USB checks](validation/QA-003/REPORT.md) passed, and the report lists what was not tested. Accepted under the maintainer's standing pre-approval. It was submitted in [product PR #166](https://github.com/MattCarneiiro/shieldbreaker/pull/166) and [knowledge PR #61](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/61). Integration is pending after QA-001.

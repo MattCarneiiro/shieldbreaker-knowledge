@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How does the connection behave when the link breaks? | [Connectivity validation](specifications/QA-002.md) and [SHIELD checks](validation/QA-002/REPORT.md)
 Where is the user documentation? | [User documentation](specifications/QA-006.md) and [test plan](validation/QA-006/TEST-PLAN.md)
 What does ShieldBreaker defend against? | [Security validation](specifications/QA-003.md) and [SHIELD checks](validation/QA-003/REPORT.md)
 How is the whole Host tested? | [Integration tests](specifications/QA-001.md) and [SHIELD checks](validation/QA-001/REPORT.md)
