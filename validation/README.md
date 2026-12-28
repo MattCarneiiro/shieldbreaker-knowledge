@@ -56,3 +56,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [AI-011 · Agent notifications](AI-011/REPORT.md)
 - [AI-012 · Code changes viewer](AI-012/REPORT.md)
 - [AI-013 · Agent approvals](AI-013/REPORT.md)
+- [QA-001 · Integration tests](QA-001/REPORT.md)

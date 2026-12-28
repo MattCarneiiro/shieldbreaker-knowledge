@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How is the whole Host tested? | [Integration tests](specifications/QA-001.md) and [SHIELD checks](validation/QA-001/REPORT.md)
 How does the tablet answer the approval requests of an agent? | [Agent approvals](specifications/AI-013.md) and [SHIELD checks](validation/AI-013/REPORT.md)
 How does the tablet show what an agent changed? | [Code changes viewer](specifications/AI-012.md) and [SHIELD checks](validation/AI-012/REPORT.md)
 How does the tablet say that an agent finished? | [Agent notifications](specifications/AI-011.md) and [SHIELD checks](validation/AI-011/REPORT.md)
