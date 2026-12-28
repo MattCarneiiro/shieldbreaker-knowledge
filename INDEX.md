@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How does the tablet send a prompt to an agent? | [Prompt submission](specifications/AI-004.md) and [SHIELD checks](validation/AI-004/REPORT.md)
 How does the tablet continue a saved Codex session? | [Codex sessions](specifications/AI-003.md) and [SHIELD checks](validation/AI-003/REPORT.md)
 How does the Host run Codex? | [Codex adapter](specifications/AI-002.md) and [SHIELD checks](validation/AI-002/REPORT.md)
 How does the tablet list the AI agents of the PC? | [Generic agent contract](specifications/AI-001.md) and [SHIELD checks](validation/AI-001/REPORT.md)

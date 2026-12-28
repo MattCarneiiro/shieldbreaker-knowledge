@@ -46,3 +46,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [AI-001 · Generic agent contract](AI-001/REPORT.md)
 - [AI-002 · Codex adapter](AI-002/REPORT.md)
 - [AI-003 · Codex sessions](AI-003/REPORT.md)
+- [AI-004 · Prompt submission](AI-004/REPORT.md)
