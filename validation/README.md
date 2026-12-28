@@ -62,3 +62,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [QA-002 · Connectivity validation](QA-002/REPORT.md)
 - [QA-004 · Hardware validation](QA-004/REPORT.md)
 - [QA-005 · Regression fixes](QA-005/REPORT.md)
+- [DEV-004 · Git changes](DEV-004/REPORT.md)
