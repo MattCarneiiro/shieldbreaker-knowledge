@@ -48,3 +48,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [AI-003 · Codex sessions](AI-003/REPORT.md)
 - [AI-004 · Prompt submission](AI-004/REPORT.md)
 - [AI-005 · Event streaming](AI-005/REPORT.md)
+- [AI-006 · Execution state](AI-006/REPORT.md)
