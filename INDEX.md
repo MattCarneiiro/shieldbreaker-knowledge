@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How can the deck follow the foreground app? | [Contextual deck pages](specifications/MAC-012.md)
 How does the Host register project folders? | [Developer workspaces](specifications/DEV-001.md) and [SHIELD checks](validation/DEV-001/REPORT.md)
 How do I move a deck layout to a file? | [Deck layout file](specifications/MAC-014.md) and [SHIELD checks](validation/MAC-014/REPORT.md)
 How do deck buttons show what the Host allows? | [Allowed actions on buttons](specifications/MAC-013.md) and [SHIELD checks](validation/MAC-013/REPORT.md)
