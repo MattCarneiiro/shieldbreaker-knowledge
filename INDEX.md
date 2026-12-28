@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How does the tablet run a task in a project? | [Authorized tasks](specifications/DEV-008.md) and [SHIELD checks](validation/DEV-008/REPORT.md)
 How does the tablet start or stop a container? | [Docker container control](specifications/DEV-007.md) and [SHIELD checks](validation/DEV-007/REPORT.md)
 How does the tablet list Docker containers? | [Docker container list](specifications/DEV-006.md) and [SHIELD checks](validation/DEV-006/REPORT.md)
 How does the tablet open a project in VS Code? | [Open in VS Code](specifications/DEV-005.md) and [SHIELD checks](validation/DEV-005/REPORT.md)
