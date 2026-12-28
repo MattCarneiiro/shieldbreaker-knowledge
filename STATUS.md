@@ -1,5 +1,7 @@
 # Engineering status
 
+**In progress · [QA-004 — Hardware Validation](tasks/QA-004.md)** — The [measurements](validation/QA-004/REPORT.md) met every limit except the charge, which falls on a USB port of the PC. Checks that need Docker, a WSL distribution, Claude Code and four fingers are open. This feature has no product code.
+
 **In progress · [QA-002 — Connectivity Validation](tasks/QA-002.md)** — The [USB and Wi-Fi checks](validation/QA-002/REPORT.md) passed, with a session of over 30 minutes. A real unplugged cable and the sleep of the PC are open. This feature has no product code. It was submitted in [knowledge PR #63](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/63).
 
 **Implemented, physical checks incomplete · [QA-006 — User Documentation](tasks/QA-006.md)** — All 789 Host and 459 Android tests passed. The product has a user guide in `docs/`, from installation to troubleshooting. Nobody has followed it from a clean start yet. It was submitted in [product PR #167](https://github.com/MattCarneiiro/shieldbreaker/pull/167) and [knowledge PR #62](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/62). Integration is pending after QA-003.
