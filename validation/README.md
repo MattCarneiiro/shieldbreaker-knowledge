@@ -43,3 +43,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [DEV-012 · WSL distributions](DEV-012/REPORT.md)
 - [DEV-013 · Local server monitoring](DEV-013/REPORT.md)
 - [DEV-011 · Log streaming](DEV-011/REPORT.md)
+- [AI-001 · Generic agent contract](AI-001/REPORT.md)
