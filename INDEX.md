@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How does the tablet stop an agent? | [Operation cancellation](specifications/AI-007.md) and [SHIELD checks](validation/AI-007/REPORT.md)
 How does the tablet show what an agent is doing? | [Execution state](specifications/AI-006.md) and [SHIELD checks](validation/AI-006/REPORT.md)
 How does the tablet follow an agent session? | [Event streaming](specifications/AI-005.md) and [SHIELD checks](validation/AI-005/REPORT.md)
 How does the tablet send a prompt to an agent? | [Prompt submission](specifications/AI-004.md) and [SHIELD checks](validation/AI-004/REPORT.md)
