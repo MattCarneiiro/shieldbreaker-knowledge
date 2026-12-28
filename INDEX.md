@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+Where is the user documentation? | [User documentation](specifications/QA-006.md) and [test plan](validation/QA-006/TEST-PLAN.md)
 What does ShieldBreaker defend against? | [Security validation](specifications/QA-003.md) and [SHIELD checks](validation/QA-003/REPORT.md)
 How is the whole Host tested? | [Integration tests](specifications/QA-001.md) and [SHIELD checks](validation/QA-001/REPORT.md)
 How does the tablet answer the approval requests of an agent? | [Agent approvals](specifications/AI-013.md) and [SHIELD checks](validation/AI-013/REPORT.md)
