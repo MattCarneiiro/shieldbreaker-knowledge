@@ -44,3 +44,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [DEV-013 · Local server monitoring](DEV-013/REPORT.md)
 - [DEV-011 · Log streaming](DEV-011/REPORT.md)
 - [AI-001 · Generic agent contract](AI-001/REPORT.md)
+- [AI-002 · Codex adapter](AI-002/REPORT.md)
