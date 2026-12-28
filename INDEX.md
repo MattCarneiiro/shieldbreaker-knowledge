@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How does the tablet run a project build? | [Build execution](specifications/DEV-010.md) and [SHIELD checks](validation/DEV-010/REPORT.md)
 How does the tablet run project tests? | [Test execution](specifications/DEV-009.md) and [SHIELD checks](validation/DEV-009/REPORT.md)
 How does the tablet run a task in a project? | [Authorized tasks](specifications/DEV-008.md) and [SHIELD checks](validation/DEV-008/REPORT.md)
 How does the tablet start or stop a container? | [Docker container control](specifications/DEV-007.md) and [SHIELD checks](validation/DEV-007/REPORT.md)
