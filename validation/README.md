@@ -40,3 +40,4 @@ Use the [template](VALIDATION-TEMPLATE.md) to distinguish technical checks from 
 - [DEV-008 · Authorized tasks](DEV-008/REPORT.md)
 - [DEV-009 · Test execution](DEV-009/REPORT.md)
 - [DEV-010 · Build execution](DEV-010/REPORT.md)
+- [DEV-012 · WSL distributions](DEV-012/REPORT.md)
