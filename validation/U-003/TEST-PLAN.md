@@ -1,19 +1,21 @@
 # U-003 · Automatic connection test plan
 
+The [report](../EP-U/REPORT.md) says what was seen and what is open.
+
 Start with a paired tablet, one registered project, USB and Wi-Fi available, and a disconnected app. Use the Host of [U-001](../../specifications/U-001.md), which serves USB and Wi-Fi together. The console Host serves one transport at a time.
 
 # | Step on the SHIELD | Expected | Result
 ---:|---|---|---
-1 | Tap **Connect**, type the PC address and tap **Connect**. Select a project. Rotate the tablet. | It connects again without a tap, with the same project. | Pending
-2 | Turn the screen off and on. | It connects again, with the same project. | Pending
+1 | Tap **Connect**, type the PC address and tap **Connect**. Select a project. Rotate the tablet. | It connects again without a tap, with the same project. | Passed in part
+2 | Turn the screen off and on. | It connects again, with the same project. | Passed
 3 | Leave the app and return after an hour. | It connects again. | Pending
-4 | Force stop the app and open it. Then restart the tablet and open it. | It connects without a tap, with the same project. | Pending
-5 | Tap **Disconnect**, close the app and open it. | It stays disconnected. | Pending
-6 | Tap **Connect**. | It connects with one tap, without a dialog. | Pending
+4 | Force stop the app and open it. Then restart the tablet and open it. | It connects without a tap, with the same project. | Passed
+5 | Tap **Disconnect**, close the app and open it. | It stays disconnected. | Passed
+6 | Tap **Connect**. | It connects with one tap, without a dialog. | Passed
 7 | Unplug the cable with Wi-Fi available. | The header changes from **USB · Connected** to **Wi-Fi · Connected**. | Pending
 8 | Plug the cable in during the Wi-Fi session. | The session stays on Wi-Fi. | Pending
 9 | Run only the console Host for Wi-Fi and add the USB mapping with `adb reverse tcp:38471 tcp:38471`. Open the app. | The app connects over Wi-Fi without **Check pairing**. | Pending
-10 | Close the Host, open the app, wait two minutes and start the Host. | It connects within 30 seconds after the Host is ready. | Pending
+10 | Close the Host, open the app, wait two minutes and start the Host. | It connects within 30 seconds after the Host is ready. | Passed in part
 11 | On a PC with another pairing of its own, or after removing the pairing and pairing again without this tablet, start the Host. | **Check pairing**, and the attempts stop. | Pending
 12 | Leave the app and return after step 11. | It tries once more and shows **Check pairing** again. | Pending
 13 | Restore the pairing. Allow an action and cut the connection right after tapping it. | **Result unknown**, and the PC does not run it again. | Pending
