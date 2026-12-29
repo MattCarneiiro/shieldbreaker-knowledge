@@ -1,6 +1,6 @@
 # Engineering status
 
-**Accepted · [DEV-004 — Git Diff Viewer](tasks/DEV-004.md)** — All 809 Host and 471 Android tests passed on client 0.49.0. With the `git.diff` grant, the paired tablet lists the staged and unstaged changes of the selected project and shows each diff. The [SHIELD checks](validation/DEV-004/REPORT.md) ran over USB. Accepted under the maintainer's standing pre-approval. Integration is pending.
+**Accepted · [DEV-004 — Git Diff Viewer](tasks/DEV-004.md)** — All 809 Host and 471 Android tests passed on client 0.49.0. With the `git.diff` grant, the paired tablet lists the staged and unstaged changes of the selected project and shows each diff. The [SHIELD checks](validation/DEV-004/REPORT.md) ran over USB. Accepted under the maintainer's standing pre-approval. It was submitted in [product PR #169](https://github.com/MattCarneiiro/shieldbreaker/pull/169) and [knowledge PR #66](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/66). Integration is pending.
 
 **Accepted · [QA-005 — Regression Fixes](tasks/QA-005.md)** — All 789 Host and 459 Android tests passed. Two tests no longer depend on the speed of the PC, and the troubleshooting page covers WPA3 and a restarted tablet. The [checks](validation/QA-005/REPORT.md) list what was not tested. Accepted under the maintainer's standing pre-approval. It was submitted in [product PR #168](https://github.com/MattCarneiiro/shieldbreaker/pull/168) and [knowledge PR #65](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/65). Integration is pending after QA-006.
 
