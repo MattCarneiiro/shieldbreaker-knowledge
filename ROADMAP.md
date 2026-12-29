@@ -127,6 +127,15 @@ Order | Feature ID | Title
 84 | EP-P | P — Updates and Distribution
 85 | EP-T | T — Engineering Infrastructure
 
+The maintainer opened EP-U first on 2026-12-29. Its features are:
+
+Order | Feature ID | Title | Needs
+---:|---|---|---
+1 | U-001 | Host as a Windows program | —
+1 | U-002 | Remembered grants | —
+1 | U-003 | Automatic connection on the tablet | —
+2 | U-004 | Settings window | U-001, U-002
+
 ## Expansion
 
 Order | Feature ID | Title
