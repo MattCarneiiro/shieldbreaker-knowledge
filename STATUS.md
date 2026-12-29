@@ -1,6 +1,6 @@
 # Engineering status
 
-**Accepted · [REL-001 — Release v0.1](tasks/REL-001.md)** — `scripts/Build-Release.ps1` makes a ZIP file with the Host, the app and the scripts. All 809 Host and 471 Android tests passed. The [checks](validation/REL-001/REPORT.md) passed in part: the maintainer approved the usability, but the APK of the package has not run on a tablet. Nothing is published. Integration is pending.
+**Accepted · [REL-001 — Release v0.1](tasks/REL-001.md)** — `scripts/Build-Release.ps1` makes a ZIP file with the Host, the app and the scripts. All 809 Host and 471 Android tests passed. The [checks](validation/REL-001/REPORT.md) passed in part: the maintainer approved the usability, but the APK of the package has not run on a tablet. Nothing is published. It was submitted in [product PR #170](https://github.com/MattCarneiiro/shieldbreaker/pull/170) and [knowledge PR #67](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/67). Integration is pending.
 
 **Accepted · [DEV-004 — Git Diff Viewer](tasks/DEV-004.md)** — All 809 Host and 471 Android tests passed on client 0.49.0. With the `git.diff` grant, the paired tablet lists the staged and unstaged changes of the selected project and shows each diff. The [SHIELD checks](validation/DEV-004/REPORT.md) ran over USB. Accepted under the maintainer's standing pre-approval. It was submitted in [product PR #169](https://github.com/MattCarneiiro/shieldbreaker/pull/169) and [knowledge PR #66](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/66). Integration is pending.
 
