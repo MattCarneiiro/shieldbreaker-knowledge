@@ -6,7 +6,7 @@ Start with the Windows program, the SHIELD on the cable and a small demo project
 
 # | Step | Expected | Result
 ---:|---|---|---
-1 | Forget the pairing on both sides. Pair again with **Settings → Tablet → Pair**. | The tablet connects without a script. Every grant is off. | Pending
+1 | Forget the pairing on both sides. Pair again with **Settings → Tablet → Pair**. | The tablet connects without a script. Every grant is off. | Passed
 2 | Choose **Pair** while the same tablet is paired. | It says that the tablet is paired, and the session stays. | Passed
 3 | Choose **Pair** with another tablet, or after **Forget** and **Prepare** only on this one. | Refused until the user forgets the old one. | Pending
 4 | Add a project with an empty name, then with a whole drive as its folder, then correctly. | The wrong field is named twice. Then the project is in the list. | Passed

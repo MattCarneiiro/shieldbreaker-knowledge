@@ -4,6 +4,7 @@ Checked on 2026-12-29 on the maintainer's PC and the SHIELD Tablet K1 (API 24) o
 
 | Step | Observed behavior |
 | --- | --- |
+| 1 | With `counter.increment` allowed, **Forget** asked first. It then removed the pairing, `grants.json` and the cable mapping, and the tablet lost its session. **Pair** was refused while the tablet kept its old trust, and again before **Prepare**. After **Forget** and **Prepare** on the tablet, **Pair** worked. The tablet connected with every grant off, and an action worked after a new grant. |
 | 2 | **Pair** read both pins from the tablet and said that it is paired. |
 | 4 and 5 | An empty name, a whole drive and a `&` in an argument were refused with the name of the field. The program then wrote the three changed files and no other. The tablet connected again within five seconds. |
 | 6 | The new project and task were on the tablet, and the task ran. |
@@ -21,8 +22,7 @@ Checked on 2026-12-29 on the maintainer's PC and the SHIELD Tablet K1 (API 24) o
 
 ## Open
 
-- **Forget** and a new pairing from the window. It removes the pairing that the maintainer uses.
-- A second tablet.
+- Step 3: a second tablet, or a new tablet key while the PC keeps the old pairing. The automated tests cover it.
 - The rest of step 13, and step 14.
 - A PC that never had ShieldBreaker.
 - `SessionTests.EveryRegisteredRequestNeedsItsGrantAndRefusesAnythingElse` failed once, while a build ran at the same time. Its message was not kept. It then passed in 6 full runs and 20 runs of the integration tests under load. The cause is unknown.

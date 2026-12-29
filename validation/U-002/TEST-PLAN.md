@@ -11,6 +11,6 @@ These checks need the Windows program of U-001 and the paired SHIELD.
 3 | Choose **Block everything**, then restart the PC. | Every grant is off. | Pending
 4 | Exit the program, cut the end off `grants.json` and start it. | Every grant is off, the window says why, and the file is unchanged. | Passed
 5 | Change an allowed script and its hash, then restart. | Only that slot is off, and the window names it. | Passed
-6 | Remove the pairing on the PC and the tablet, pair again and start the program. | Every grant is off. | Pending
+6 | Remove the pairing on the PC and the tablet, pair again and start the program. | Every grant is off. | Passed
 7 | End the process in Task Manager right after a change, then start it. | The old or the new state, and no damaged file. | Passed
 8 | Start the console Host with saved grants. | Every action starts blocked, and `grants.json` is unchanged. | Passed

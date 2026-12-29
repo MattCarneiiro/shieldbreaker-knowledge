@@ -53,5 +53,6 @@ The step numbers are those of the test plans of [U-001](../U-001/TEST-PLAN.md), 
 - Wi-Fi with the program, including the change from USB to Wi-Fi. It needs a network that Windows marks as private.
 - A real unplugged cable, a real sign-in with **Start with Windows**, and an hour away from the app.
 - Keyboard only, Narrator, and a display at 150 and 200 percent.
-- A new pairing with saved grants, a wrong pairing, and a connection cut right after a tap.
+- A new pairing with saved grants was open here. It [passed with U-004](../U-004/REPORT.md).
+- A wrong pairing, and a connection cut right after a tap.
 - After the tablet restarted, an `adb` server that had run on this PC for two days no longer listed it, while a new server did. The program then said **No tablet on the cable.** The troubleshooting page tells what to do.
