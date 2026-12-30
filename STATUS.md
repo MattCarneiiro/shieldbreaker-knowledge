@@ -1,5 +1,7 @@
 # Engineering status
 
+**Implemented, physical checks pending · [U-005 — Mouse and keyboard](tasks/U-005.md)** — All 1016 Host and 536 Android tests passed. The tablet moves the mouse of the PC, clicks, scrolls, sends text and presses the usual keys, with the grants `input.mouse` and `input.keyboard`. It was not used with a real PC yet. The [report](validation/U-005/REPORT.md) lists what is open. It is on top of UI-009 and was not submitted.
+
 **Implemented, physical checks incomplete · [UI-009 — Visual identity](tasks/UI-009.md)** — All 979 Host and 510 Android tests passed. The app and the Windows program share one look, drawn from the same files. The app has new places, with the PC controls ready on **Home** and **Control**. The maintainer approved the direction. Every screen was [checked as a picture](validation/UI-009/REPORT.md). The dev app ran on the SHIELD without a PC connected, and scrolling still misses frames there. It is not submitted.
 
 **Implemented, physical checks incomplete · [U-004 — Settings window](tasks/U-004.md)** — All 956 Host and 501 Android tests passed. The Windows program pairs the tablet and edits projects, tasks, slots, servers and agents. The [checks over USB](validation/U-004/REPORT.md) passed, with a new pairing from the window. Adding an agent, a second tablet and accessibility are open. It was submitted in [product PR #173](https://github.com/MattCarneiiro/shieldbreaker/pull/173) and [knowledge PR #70](https://github.com/MattCarneiiro/shieldbreaker-knowledge/pull/70). Integration is pending.
