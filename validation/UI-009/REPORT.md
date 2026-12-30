@@ -9,8 +9,8 @@ Checked on 2026-12-30 on the maintainer's PC with local builds. All 979 Host and
 | 3 | Every window was drawn from the code of the program with invented data, on a desktop that nobody sees. |
 | 4 | The contrast colors came from a switch in the test, not from Windows. |
 | 5 | A test on each side compares the files or reads them directly. |
-| 7 | Partly. The dev app 0.1.0 was updated, and its saved pages and theme stayed. The app in use was not touched. |
-| 8 | Partly. Twelve quick taps on the touch test were all counted, at 5 ms for a typical frame and with 2 % of late frames. A piece that can't work says why. One finger, no PC. |
+| 7 | The dev app 0.1.0 was updated, and its saved pages and theme stayed. With the permission of the maintainer, the app in use was then updated too. It kept its pairing and connected by itself. |
+| 8 | Partly. Twelve quick taps on the touch test were all counted, at 5 ms for a typical frame and with 2 % of late frames. A piece that can't work says why. With the PC connected, Calculator, Notepad, volume and mute worked from the tablet. One finger only. |
 | 9 | Partly, and the goal of no missed frame is not met. See the table below. The tablet was not turned. |
 | 10 | Partly. No frame was drawn in 20 seconds without a touch. |
 
@@ -27,6 +27,7 @@ The settings of Android itself had 37 % late frames in the same scroll. The pict
 
 ## Corrected during the checks
 
+- The keyboard of the tablet covered the buttons of the dialog that renames a piece.
 - With long labels, Android piled up the buttons of a dialog and they lost their width. They now have a row of their own, and a test measures them.
 - Windows drew the buttons of the program itself in the dark mode. The flat style stops that.
 - The windows ignored the scale of the screen, because the layout ran before it was known.
@@ -36,6 +37,5 @@ The settings of Android itself had 37 % late frames in the same scroll. The pict
 
 ## Open
 
-- The rest of steps 7 to 10, with a PC connected, and steps 11 to 14. Only the maintainer can judge the feel of a touch.
+- The rest of steps 8 to 10, and steps 11 to 14. **Select all**, **Find**, the playback keys and a folder button were not seen to take effect. Only the maintainer can judge the feel of a touch.
 - The late frames of step 9.
-- The first installation over the version in use needs the permission of the maintainer.
