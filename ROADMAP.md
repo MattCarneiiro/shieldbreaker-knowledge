@@ -135,6 +135,7 @@ Order | Feature ID | Title | Needs
 1 | U-002 | Remembered grants | —
 1 | U-003 | Automatic connection on the tablet | —
 2 | U-004 | Settings window | U-001, U-002
+3 | U-005 | Mouse and keyboard | U-002, UI-009
 
 ## Expansion
 
