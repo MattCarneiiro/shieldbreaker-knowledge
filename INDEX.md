@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How does the tablet open programs, set the volume, control the PC and ask for a permission? | The specifications [U-006](specifications/U-006.md) to [U-011](specifications/U-011.md), with a test plan for each, and the [checks](validation/EP-U/REPORT-2.md)
 How does the tablet move the mouse of the PC and type on it? | [Mouse and keyboard](specifications/U-005.md) and [checks](validation/U-005/REPORT.md)
 How do the app and the Windows program look, and how will new screens look? | [Visual identity](specifications/UI-009.md), [ADR-0003](decisions/ADR-0003-visual-identity.md) and [checks](validation/UI-009/REPORT.md)
 How will the Host work every day? | [ADR-0002](decisions/ADR-0002-host-for-daily-use.md) and the specifications [U-001](specifications/U-001.md) to [U-004](specifications/U-004.md), with the [checks](validation/EP-U/REPORT.md) and those of the [settings window](validation/U-004/REPORT.md)

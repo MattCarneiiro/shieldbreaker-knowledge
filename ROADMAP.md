@@ -136,6 +136,12 @@ Order | Feature ID | Title | Needs
 1 | U-003 | Automatic connection on the tablet | —
 2 | U-004 | Settings window | U-001, U-002
 3 | U-005 | Mouse and keyboard | U-002, UI-009
+4 | U-006 | Open any program of the PC | U-005
+4 | U-007 | Real volume and PC keys | U-005
+4 | U-008 | Names of the slots | U-004
+4 | U-009 | Ask for a permission from the tablet | U-002, U-005
+4 | U-010 | State of the PC on the tablet | UI-009
+4 | U-011 | The app in Portuguese | UI-009
 
 ## Expansion
 
