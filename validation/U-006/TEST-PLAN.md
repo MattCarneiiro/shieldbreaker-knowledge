@@ -8,7 +8,7 @@ Start with the Windows program, the paired SHIELD on the cable and an unlocked P
 ---:|---|---
 1 | Open **Programs** from **Home**, then from **Control**. | The same screen. Back returns to the place it came from.
 2 | Look at the screen with `app.open` off. | A lock on the pieces that lead here and the words to allow it. No names.
-3 | Allow `app.open` and tap **Try again**. | Reading, then the programs. The locks go away.
+3 | Tap **Ask the PC** and allow it there. | Reading, then the programs. The locks go away.
 4 | Compare the list with the Start menu of the PC. | Classic and Store programs are there. No web links, documents, help, uninstallers or ShieldBreaker. Note what is missing or should not be there.
 5 | Search with two letters, with accents and without, and clear the search. | The right programs, names that start with the text first.
 6 | Open a classic program, a Store program and a game. | Each opens, the keyboard closes, the tablet says so and the log has the name.

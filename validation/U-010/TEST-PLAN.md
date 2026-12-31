@@ -4,7 +4,7 @@ Start with the Windows program and the tablet app of the same version, the paire
 
 # | Step | Expected
 ---:|---|---
-1 | Open **Control** and scroll to the end. | **This PC** shows gauges with a lock and tells what to allow. A touch tells it in the bar.
+1 | Open **Control** and scroll to the end. | **State of the PC** shows gauges with a lock and tells what to allow. A touch tells it in the bar.
 2 | Allow `pc.status` in the group **This PC** of the Windows program. Wait 15 seconds. | The lock goes away and the values appear. The processor follows one reading later.
 3 | Compare with the Task Manager and File Explorer. | Processor and memory are close. The free space of the disk of Windows matches, in whole GB.
 4 | Start something heavy on the PC, then stop it. | The processor gauge walks up and down without a jump of the screen.
@@ -15,7 +15,7 @@ Start with the Windows program and the tablet app of the same version, the paire
 9 | Turn the animations of Android off. | The values change at once.
 10 | Use TalkBack on the panel and on the widget. | One sentence for all gauges, and no speech on each change.
 11 | Send the app to the background for a minute and come back. | The values are fresh again within a few seconds.
-12 | Look at the log of the PC while the panel is open, allowed and then blocked. | No line for each reading. A blocked request is logged.
+12 | Look at the log of the PC while the panel is open, allowed and then blocked. | No line for each reading. A blocked request is logged once.
 13 | Export the layout file with the widget and import it again. | The widget stays on its page.
 14 | Disconnect. | The gauges say that the tablet is not connected.
 
