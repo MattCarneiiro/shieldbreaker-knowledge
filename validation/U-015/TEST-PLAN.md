@@ -25,5 +25,5 @@ Specification row | Automated test | Step
 3 | `ScreenToolkitTests.ARefusedScreenGivesTheSentenceOfTheHostAndChangesNothing` | 7
 4 | `ScreenToolkitTests.TheNotificationUndoesOnlyWhileTheScreenIsStillTheOneOfTheToolkit` | 3, 8
 5 | `ScreenPipeTests.TheRealProcessPassesACallOnAndSaysWhenTheProgramIsClosed` | 9
-6 | None. The pipe is made for the current user only. | 10
+6 | `ScreenPipeTests.OnlyThisUserOnThisPcMayOpenIt` checks the access rules of the pipe. | 10
 7 | `ScreenPipeTests.JunkAndAClientThatLeavesOrNeverReadsDoNoHarm`, `ScreenPipeTests.MuteClientsLeaveTheOthersServedAndAreDropped` | None
