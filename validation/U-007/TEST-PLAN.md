@@ -2,7 +2,7 @@
 
 No report yet. The steps below are open.
 
-Start with the Windows program and the app of the same version, the paired SHIELD on the cable, an unlocked PC with sound playing, and the volume of Windows in view. `media.level` and the six `pc.` permissions are off.
+Start with the Windows program and the app of the same version, the paired SHIELD on the cable, an unlocked PC with sound playing, and the volume of Windows in view. `media.level` and the five permissions of the keys are off.
 
 # | Step | Expected
 ---:|---|---
@@ -19,7 +19,7 @@ Start with the Windows program and the app of the same version, the paired SHIEL
 11 | Allow them. Tap **Desktop**, then **Task view**. | The desktop shows, then all windows.
 12 | Tap **Screenshot**. | A new picture is in the Screenshots folder of Windows.
 13 | Hold Shift on the PC and tap **Desktop**. | It is refused.
-14 | Tap **Screen off**. | The tablet gets the answer and the screen goes off. A key on the PC turns it on.
+14 | Look at **This PC** in the app and in the Windows program. | There are five keys and none for the screen alone.
 15 | Tap **Lock**, then tap **Desktop**. | The PC locks. The shortcut is refused.
 16 | Unlock. Tap **Sleep** and cancel. | Nothing happens.
 17 | Tap **Sleep** and confirm. Then wake the PC. | The tablet gets the answer, the PC sleeps and the connection returns after the wake.

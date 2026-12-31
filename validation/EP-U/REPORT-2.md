@@ -7,8 +7,8 @@ The PC was locked for a part of the checks and unlocked for the shortcuts. The P
 | Task and step | Observed behavior |
 | --- | --- |
 | Update | The pairing and the 12 permissions that were allowed stayed. The tablet connected by itself. |
-| [U-011](../U-011/TEST-PLAN.md), ask | A tap on **Pedir ao PC** opened the window near the clock with the permission and its risk. The maintainer allowed `media.level` after 6 seconds and `app.open` after 38 seconds. Both functions worked at once. |
-| U-011, no answer | A question for `pc.status` ended after 60 seconds. The tablet said that nobody answered. |
+| [U-009](../U-009/TEST-PLAN.md), ask | A tap on **Pedir ao PC** opened the window near the clock with the permission and its risk. The maintainer allowed `media.level` after 6 seconds and `app.open` after 38 seconds. Both functions worked at once. |
+| U-009, no answer | A question for `pc.status` ended after 60 seconds. The tablet said that nobody answered. |
 | [U-006](../U-006/TEST-PLAN.md), list and search | The programs of the Start menu showed in Portuguese order. `paint` found Paint, and `calc` found the calculators. |
 | U-006, open | Paint, a classic program, and Calculator, from the Store, opened on the PC. |
 | U-006, pin | Holding Calculator pinned it at the top. Holding it again removed it. |
@@ -26,7 +26,7 @@ The PC was locked for a part of the checks and unlocked for the shortcuts. The P
 | [U-008](../U-008/TEST-PLAN.md) 1, 2, 5, 8 | Blocked slots showed their number and no name. After the grant they showed the name of the folder, the file, the script and the macro. A blocked slot lost its name again within a few seconds. Empty slots did not show. |
 | U-008, run | The folder opened, the script ran and the macro opened Calculator. |
 | U-008 11 | After **Disconnect**, the names of the app came back. |
-| [U-009](../U-009/TEST-PLAN.md) | Home, Control, Programs and the messages showed in Portuguese, in portrait. Control and Programs were whole in landscape. |
+| [U-011](../U-011/TEST-PLAN.md) | Home, Control, Programs and the messages showed in Portuguese, in portrait. Control and Programs were whole in landscape. |
 
 The programs, the volume and the slots that the checks changed were put back.
 
@@ -36,9 +36,10 @@ The programs, the volume and the slots that the checks changed were put back.
 - **Sleep** did nothing on a PC with Modern Standby, although the tablet said that the PC was going to sleep. The Host now turns the screen off there, which makes Windows sleep.
 - After the cable was out or the PC slept, the running `adb` server often missed the tablet that Windows saw. The program now restarts `adb` up to three times in that case, and only when `adb` lists no other device. After the sleep it did so twice and `adb` found the tablet, but as not allowed. One more restart by hand brought the connection back without an answer on the tablet. The program now also does that one. This last step has only automated tests.
 
+- **Screen off** is gone from the app, the Host and the permissions, by decision of the maintainer. **Sleep** does the same on this PC and asks first.
+
 ## Open
 
-- **Screen off** on a PC with Modern Standby. The user guide says what happens there. It needs a decision.
 - **Desktop** with a key held on the PC, and **Sleep** and the other pieces on a page and in a macro.
 - One Host test, `EveryRegisteredRequestNeedsItsGrantAndRefusesAnythingElse`, failed once in a full run while the PC was busy. It passed in all later runs, and the cause is unknown.
 - A press on **Don't allow** and **Cancel** of a question, TalkBack, the high contrast theme and Wi-Fi on the SHIELD.
