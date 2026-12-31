@@ -1,6 +1,6 @@
 # ADR-0004 · A screen that the owner puts together on the PC
 
-Status — Accepted for design by MattCarneiiro on 2026-12-31. Only the shared types and messages exist.
+Status — Accepted for design by MattCarneiiro on 2026-12-31. Implemented in U-012 to U-015.
 
 ## Context and constraints
 
