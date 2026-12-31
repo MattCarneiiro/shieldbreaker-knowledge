@@ -17,7 +17,7 @@ Start with the Windows program, the paired SHIELD on the cable, an unlocked PC a
 9 | Turn a permission off while the screen is open. | The next touch does nothing and tells why.
 10 | Pull the cable while **Left button** is held. | The PC lets the button go within three seconds.
 11 | Hold Ctrl on the PC and send a text. | It is refused, and the field keeps the text.
-12 | Lock the PC and use the surface. | Nothing happens, or the tablet tells that the PC did not take it.
+12 | Lock the PC and use the surface. | The tablet tells that the PC did not take it.
 13 | Turn the tablet to landscape. Use both themes and TalkBack. | Everything is reachable, named and whole.
 14 | Read the log of the PC. | It has the number of characters and never the text.
 
