@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How do the app and the Windows program look, and how will new screens look? | [Visual identity](specifications/UI-009.md), [ADR-0003](decisions/ADR-0003-visual-identity.md) and [checks](validation/UI-009/REPORT.md)
 How will the Host work every day? | [ADR-0002](decisions/ADR-0002-host-for-daily-use.md) and the specifications [U-001](specifications/U-001.md) to [U-004](specifications/U-004.md), with the [checks](validation/EP-U/REPORT.md) and those of the [settings window](validation/U-004/REPORT.md)
 How is a release made and installed? | [Release v0.1](specifications/REL-001.md) and [SHIELD checks](validation/REL-001/REPORT.md)
 How do I see what changed in the selected project? | [Git changes](specifications/DEV-004.md) and [SHIELD checks](validation/DEV-004/REPORT.md)
