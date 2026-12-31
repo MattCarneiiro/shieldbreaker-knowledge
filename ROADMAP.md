@@ -142,6 +142,10 @@ Order | Feature ID | Title | Needs
 4 | U-009 | Ask for a permission from the tablet | U-002, U-005
 4 | U-010 | State of the PC on the tablet | UI-009
 4 | U-011 | The app in Portuguese | UI-009
+5 | U-012 | The PC keeps the screen of the tablet | U-002, U-006
+5 | U-013 | The tablet shows only what was chosen | U-012
+5 | U-014 | Put the screen together on the PC | U-012
+5 | U-015 | A toolkit that lets Claude set up the screen | U-012
 
 ## Expansion
 

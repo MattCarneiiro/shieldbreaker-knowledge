@@ -4,6 +4,7 @@ Read the [rules](AGENTS.md) and [project overview](PROJECT.md). Open [STATUS.md]
 
 Question | Starting point
 ---|---
+How will the owner choose what the tablet shows? | [ADR-0004](decisions/ADR-0004-owner-chosen-screen.md) and the specifications [U-012](specifications/U-012.md) to [U-015](specifications/U-015.md), with the [checks](validation/EP-U/REPORT-3.md)
 How does the tablet open programs, set the volume, control the PC and ask for a permission? | The specifications [U-006](specifications/U-006.md) to [U-011](specifications/U-011.md), with a test plan for each, and the [checks](validation/EP-U/REPORT-2.md)
 How does the tablet move the mouse of the PC and type on it? | [Mouse and keyboard](specifications/U-005.md) and [checks](validation/U-005/REPORT.md)
 How do the app and the Windows program look, and how will new screens look? | [Visual identity](specifications/UI-009.md), [ADR-0003](decisions/ADR-0003-visual-identity.md) and [checks](validation/UI-009/REPORT.md)
